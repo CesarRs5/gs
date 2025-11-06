@@ -1,0 +1,1 @@
+{"Id":"84428f72-ffb8-4798-ab1e-0fdecb465263","Name":"thor","Key":"thor","Description":"djkjdk","Price":500,"UnitInStock":4,"Discount":50,"PublisherId":"8a79d1f0-c589-45dd-9a81-6e6db896c216","Publisher":null}

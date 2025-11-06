@@ -1,0 +1,1 @@
+{"Id":"008722bd-0e25-4b07-930b-5d0758be87cd","Name":"Capitan America","Key":"capitan-america","Description":"Some text","Price":0,"UnitInStock":25,"Discount":0,"PublisherId":"7281c672-1735-4ae6-8cc1-c1b7d8e62273","Publisher":null,"Comments":[]}

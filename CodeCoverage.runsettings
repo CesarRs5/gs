@@ -1,0 +1,45 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<RunSettings>
+	<DataCollectionRunSettings>
+		<DataCollectors>
+			<DataCollector friendlyName="XPlat Code Coverage">
+				<Configuration>
+					<!-- Exclude specific namespaces, classes, or assemblies -->
+					<Exclude>
+						<!-- Exclude everything in this namespace -->
+						[Gamestore.Data*]
+
+						<!-- Exclude a specific class -->
+						[Gamestore.Data.20250729005738_InitialCreate]*
+						[Gamestore.Data.20250731170728_NullableParenid]*
+						[Gamestore.Data.20250805041622_GameClassCorrection]*
+						[Gamestore.Data.DataContextModelSnapshot]*
+
+						<!-- Exclude methods marked with a specific attribute -->
+						[*]*:MyCustomExcludeAttribute
+
+						<!-- Exclude an entire assembly (e.g., MyLibrary.dll) -->
+						[MyLibrary]*
+
+					</Exclude>
+
+					<!-- Exclude specific files by pattern -->
+					<ExcludeByFile>
+						<!-- Exclude files ending with 'Generated.cs' -->
+						**/*Generated.cs
+
+						<!-- Exclude files in a specific folder -->
+						**/Migrations/**
+
+					</ExcludeByFile>
+
+					<!-- Optional: Explicitly include specific namespaces or assemblies -->
+					<Include>
+						[MyNamespace.Core*]
+						[MyImportantLibrary*]
+					</Include>
+				</Configuration>
+			</DataCollector>
+		</DataCollectors>
+	</DataCollectionRunSettings>
+</RunSettings>

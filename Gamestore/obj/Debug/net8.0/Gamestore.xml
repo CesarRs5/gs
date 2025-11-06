@@ -1,0 +1,92 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>Gamestore</name>
+    </assembly>
+    <members>
+        <member name="T:Gamestore.Data.InitialCreate">
+            <inheritdoc />
+        </member>
+        <member name="M:Gamestore.Data.InitialCreate.Up(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:Gamestore.Data.InitialCreate.Down(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:Gamestore.Data.InitialCreate.BuildTargetModel(Microsoft.EntityFrameworkCore.ModelBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="T:Gamestore.Data.NullableParenid">
+            <inheritdoc />
+        </member>
+        <member name="M:Gamestore.Data.NullableParenid.Up(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:Gamestore.Data.NullableParenid.Down(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:Gamestore.Data.NullableParenid.BuildTargetModel(Microsoft.EntityFrameworkCore.ModelBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="T:Gamestore.Data.GameClassCorrection">
+            <inheritdoc />
+        </member>
+        <member name="M:Gamestore.Data.GameClassCorrection.Up(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:Gamestore.Data.GameClassCorrection.Down(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:Gamestore.Data.GameClassCorrection.BuildTargetModel(Microsoft.EntityFrameworkCore.ModelBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="T:Gamestore.Data.PublisherAndGameRelation">
+            <inheritdoc />
+        </member>
+        <member name="M:Gamestore.Data.PublisherAndGameRelation.Up(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:Gamestore.Data.PublisherAndGameRelation.Down(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:Gamestore.Data.PublisherAndGameRelation.BuildTargetModel(Microsoft.EntityFrameworkCore.ModelBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="T:Gamestore.Data.ORderandOrdarGame">
+            <inheritdoc />
+        </member>
+        <member name="M:Gamestore.Data.ORderandOrdarGame.Up(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:Gamestore.Data.ORderandOrdarGame.Down(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:Gamestore.Data.ORderandOrdarGame.BuildTargetModel(Microsoft.EntityFrameworkCore.ModelBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="T:Gamestore.Data.RestricBehaviorAddedToOrder">
+            <inheritdoc />
+        </member>
+        <member name="M:Gamestore.Data.RestricBehaviorAddedToOrder.Up(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:Gamestore.Data.RestricBehaviorAddedToOrder.Down(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:Gamestore.Data.RestricBehaviorAddedToOrder.BuildTargetModel(Microsoft.EntityFrameworkCore.ModelBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="T:Gamestore.Data.CommentsSetup">
+            <inheritdoc />
+        </member>
+        <member name="M:Gamestore.Data.CommentsSetup.Up(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:Gamestore.Data.CommentsSetup.Down(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:Gamestore.Data.CommentsSetup.BuildTargetModel(Microsoft.EntityFrameworkCore.ModelBuilder)">
+            <inheritdoc />
+        </member>
+    </members>
+</doc>

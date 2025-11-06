@@ -1,0 +1,1 @@
+{"Id":"d46367a4-2fd4-4227-b5ce-be02497ccd7d","Name":"Adventure1 game name","Key":"adventure1-game-name","Description":"Some text","Price":0,"UnitInStock":0,"Discount":0,"PublisherId":"7281c672-1735-4ae6-8cc1-c1b7d8e62273","Publisher":null}

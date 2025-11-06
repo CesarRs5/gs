@@ -1,0 +1,1 @@
+{"Id":"12309f6e-2d1f-47c8-a546-e9a3b08056f1","Name":"batman","Key":"batman","Description":"jdkdj","Price":50,"UnitInStock":4,"Discount":20,"PublisherId":"9e83cb44-dc7a-4186-bd81-0219fd31c6ac","Publisher":null}

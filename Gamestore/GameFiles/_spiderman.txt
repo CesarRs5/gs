@@ -1,0 +1,1 @@
+{"Id":"b2fbaabb-35bb-4f68-9f55-613651b76995","Name":"spiderman","Key":"spiderman","Description":"heroes","Price":50,"UnitInStock":5,"Discount":3,"PublisherId":"a6d3b0b1-9f60-4b4c-9964-04f90e2b0db5","Publisher":null}

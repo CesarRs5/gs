@@ -1,0 +1,1 @@
+{"Id":"f2459ac2-6cfa-4d88-baaf-ac73fafdde03","Name":"Adventure17 game name","Key":"Adventure17-game-name","Description":"Some newnew text","Price":0,"UnitInStock":0,"Discount":0,"PublisherId":"7281c672-1735-4ae6-8cc1-c1b7d8e62273","Publisher":null}

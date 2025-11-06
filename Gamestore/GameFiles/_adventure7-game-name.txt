@@ -1,0 +1,1 @@
+{"Id":"1de385a5-2cf7-45d8-bf91-7934c425eb82","Name":"Adventure7 game name","Key":"adventure7-game-name","Description":"Some text"}

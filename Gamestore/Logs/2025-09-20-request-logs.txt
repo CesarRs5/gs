@@ -1,0 +1,35 @@
+2025-09-20 05:32:59 - IP: ::1 - URL: https://localhost:7072/Publishers - Request: {
+  "publisher": {
+    "companyName": "",
+    "homePage": "string",
+    "description": "string"
+  }
+} - Response Code: 200 - Response: {"id":"2872a549-7a38-4c92-800b-afec59fd1d6e","companyName":"","homePage":"string","description":"string","games":[]} - TimeTaken: 887.8239 ms
+2025-09-20 05:33:17 - IP: ::1 - URL: https://localhost:7072/Publishers - Request: {
+  "publisher": {
+    ,
+    "homePage": "string",
+    "description": "string"
+  }
+} - Response Code: 400 - Response: {"type":"https://tools.ietf.org/html/rfc9110#section-15.5.1","title":"One or more validation errors occurred.","status":400,"errors":{"request":["The request field is required."],"$.publisher":["',' is an invalid start of a property name. Expected a '\"'. Path: $.publisher | LineNumber: 2 | BytePositionInLine: 4."]},"traceId":"00-0f716d264ce4c66f682a2ec565ba18ec-7b37744b56290da5-00","requestedId":"0HNFO0RA3QME7:00000002"} - TimeTaken: 123.8032 ms
+2025-09-20 05:33:35 - IP: ::1 - URL: https://localhost:7072/Publishers - Request: {
+  "publisher": {
+    
+    "homePage": "string",
+    "description": "string"
+  }
+} - Response Code: 400 - Response: {"type":"https://tools.ietf.org/html/rfc9110#section-15.5.1","title":"One or more validation errors occurred.","status":400,"errors":{"request":["The request field is required."],"$.publisher":["JSON deserialization for type 'Gamestore.Dtos.PublisherDto' was missing required properties including: 'companyName'."]},"traceId":"00-80c18a9ddfae65971d74bb5a5603e64e-fd9bb8578a79a278-00","requestedId":"0HNFO0RA3QME7:00000003"} - TimeTaken: 17.9932 ms
+2025-09-20 05:33:57 - IP: ::1 - URL: https://localhost:7072/Publishers - Request: {
+  "publisher": {
+    "companyName": null,
+    "homePage": "string",
+    "description": "string"
+  }
+} - Response Code: 400 - Response: {"type":"https://tools.ietf.org/html/rfc9110#section-15.5.1","title":"One or more validation errors occurred.","status":400,"errors":{"Publisher.CompanyName":["The CompanyName field is required."]},"traceId":"00-217f00c4f0376be6f5040b740aa9b60f-093deffa9951b98c-00","requestedId":"0HNFO0RA3QME7:00000004"} - TimeTaken: 3.557 ms
+2025-09-20 05:44:58 - IP: ::1 - URL: https://localhost:7072/Publishers - Request: {
+  "publisher": {
+    "companyName": null,
+    "homePage": "string",
+    "description": "string"
+  }
+} - Response Code: 400 - Response: {"type":"https://tools.ietf.org/html/rfc9110#section-15.5.1","title":"One or more validation errors occurred.","status":400,"errors":{"Publisher.CompanyName":["The CompanyName field is required."]},"traceId":"00-dcbd127e568f92f616adec1c62b26085-e0234cf4050b7026-00","requestedId":"0HNFO130Q3KED:00000002"} - TimeTaken: 47.2474 ms

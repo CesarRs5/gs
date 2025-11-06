@@ -1,0 +1,97 @@
+2025-10-04 00:05:42 - IP: ::1 - URL: http://localhost:5296/Games - Request: {
+   "game": {
+    "name": "thor",
+    "key": "thor",
+    "description": "thor",
+    "id" : "16ba98ec-b509-448b-9f60-5d16a1a58ad3",
+    "price": 5,
+    "discount" : 2, 
+    "unitInStock" :23
+  },
+  "genres": [
+    "b1a62ebc-49e2-469b-8ac8-88d048b9a629",
+    "82aea3eb-16d6-40a2-abd6-bc80985e623e"
+  ],
+  "platforms": [
+    "a7b26772-e4ec-4f4b-a961-7b7c76cb1f88",
+    "b2d4f9cf-1e14-440d-991a-5c9caefcfb10"
+  ],
+  "publisher": "a6d3b0b1-9f60-4b4c-9964-04f90e2b0db5"
+} - Response Code: 204 - Response:  - TimeTaken: 318.9149 ms
+2025-10-04 00:06:04 - IP: ::1 - URL: http://localhost:5296/Games - Request:  - Response Code: 200 - Response: [{"id":"aa5e78cf-a1ef-4921-8009-3b073d560d08","description":"kjdkdkjd","key":"batman","name":"batman","price":199,"discount":50,"unitInStock":4},{"id":"008722bd-0e25-4b07-930b-5d0758be87cd","description":"Some text","key":"capitan-america","name":"Capitan America","price":0,"discount":0,"unitInStock":0},{"id":"16ba98ec-b509-448b-9f60-5d16a1a58ad3","description":"thor","key":"thor","name":"thor","price":5,"discount":2,"unitInStock":23},{"id":"3b3891e1-3a87-4eb3-bae4-fbed3e75bfe6","description":"heroes","key":"spiderman","name":"spiderman","price":500,"discount":50,"unitInStock":8}] - TimeTaken: 67.8121 ms
+2025-10-04 00:06:46 - IP: ::1 - URL: http://localhost:5296/games - Request:  - Response Code: 200 - Response: [{"id":"aa5e78cf-a1ef-4921-8009-3b073d560d08","description":"kjdkdkjd","key":"batman","name":"batman","price":199,"discount":50,"unitInStock":4},{"id":"008722bd-0e25-4b07-930b-5d0758be87cd","description":"Some text","key":"capitan-america","name":"Capitan America","price":0,"discount":0,"unitInStock":0},{"id":"16ba98ec-b509-448b-9f60-5d16a1a58ad3","description":"thor","key":"thor","name":"thor","price":5,"discount":2,"unitInStock":23},{"id":"3b3891e1-3a87-4eb3-bae4-fbed3e75bfe6","description":"heroes","key":"spiderman","name":"spiderman","price":500,"discount":50,"unitInStock":8}] - TimeTaken: 22.8314 ms
+2025-10-04 00:07:17 - IP: ::1 - URL: http://localhost:5296/games - Request:  - Response Code: 200 - Response: [{"id":"aa5e78cf-a1ef-4921-8009-3b073d560d08","description":"kjdkdkjd","key":"batman","name":"batman","price":199,"discount":50,"unitInStock":4},{"id":"008722bd-0e25-4b07-930b-5d0758be87cd","description":"Some text","key":"capitan-america","name":"Capitan America","price":0,"discount":0,"unitInStock":0},{"id":"16ba98ec-b509-448b-9f60-5d16a1a58ad3","description":"thor","key":"thor","name":"thor","price":5,"discount":2,"unitInStock":23},{"id":"3b3891e1-3a87-4eb3-bae4-fbed3e75bfe6","description":"heroes","key":"spiderman","name":"spiderman","price":500,"discount":50,"unitInStock":8}] - TimeTaken: 46.374 ms
+2025-10-04 00:07:18 - IP: ::1 - URL: http://localhost:5296/games/thor - Request:  - Response Code: 200 - Response: {"id":"16ba98ec-b509-448b-9f60-5d16a1a58ad3","description":"thor","key":"thor","name":"thor","price":5,"discount":2,"unitInStock":23} - TimeTaken: 58.8392 ms
+2025-10-04 00:07:19 - IP: ::1 - URL: http://localhost:5296/games/thor/File - Request:  - Response Code: 200 - Response: File downloading is started - TimeTaken: 160.4874 ms
+2025-10-04 00:07:19 - IP: ::1 - URL: http://localhost:5296/games/thor/publishers - Request:  - Response Code: 200 - Response: {"id":"8a79d1f0-c589-45dd-9a81-6e6db896c216","companyName":"Epic Visuals","homePage":"https://epicvisuals.com","description":"A leading publisher specializing in high-quality games with stunning visuals."} - TimeTaken: 204.4761 ms
+2025-10-04 00:07:19 - IP: ::1 - URL: http://localhost:5296/games/thor/platforms - Request:  - Response Code: 200 - Response: [] - TimeTaken: 537.4723 ms
+2025-10-04 00:07:19 - IP: ::1 - URL: http://localhost:5296/games/thor/genres - Request:  - Response Code: 200 - Response: [{"id":"b1a62ebc-49e2-469b-8ac8-88d048b9a629","name":"Strategy","parentGenreId":null}] - TimeTaken: 566.3565 ms
+2025-10-04 00:07:24 - IP: ::1 - URL: http://localhost:5296/publishers/Epic%20Visuals - Request:  - Response Code: 200 - Response: {"id":"8a79d1f0-c589-45dd-9a81-6e6db896c216","companyName":"Epic Visuals","homePage":"https://epicvisuals.com","description":"A leading publisher specializing in high-quality games with stunning visuals."} - TimeTaken: 45.2151 ms
+2025-10-04 00:07:24 - IP: ::1 - URL: http://localhost:5296/publishers/Epic%20Visuals/games - Request:  - Response Code: 200 - Response: [{"id":"aa5e78cf-a1ef-4921-8009-3b073d560d08","description":"kjdkdkjd","key":"batman","name":"batman","price":199,"discount":50,"unitInStock":4},{"id":"16ba98ec-b509-448b-9f60-5d16a1a58ad3","description":"thor","key":"thor","name":"thor","price":5,"discount":2,"unitInStock":23},{"id":"3b3891e1-3a87-4eb3-bae4-fbed3e75bfe6","description":"heroes","key":"spiderman","name":"spiderman","price":500,"discount":50,"unitInStock":8}] - TimeTaken: 34.8768 ms
+2025-10-04 00:08:28 - IP: ::1 - URL: http://localhost:5296/Games - Request: {
+   "game": {
+    "name": "thor",
+    "key": "thor",
+    "description": "thor",
+    "id" : "16ba98ec-b509-448b-9f60-5d16a1a58ad3",
+    "price": 5,
+    "discount" : 2, 
+    "unitInStock" :23
+  },
+  "genres": [
+    "b1a62ebc-49e2-469b-8ac8-88d048b9a629",
+    "82aea3eb-16d6-40a2-abd6-bc80985e623e"
+  ],
+  "platforms": [
+    "a7b26772-e4ec-4f4b-a961-7b7c76cb1f88",
+    "b2d4f9cf-1e14-440d-991a-5c9caefcfb10"
+  ],
+  "publisher": "378f604d-6f7b-43c9-8729-df2a7b839ca1"
+} - Response Code: 204 - Response:  - TimeTaken: 126.7661 ms
+2025-10-04 00:10:05 - IP: ::1 - URL: http://localhost:5296/Games - Request: {
+   "game": {
+    "name": "thor",
+    "key": "thor",
+    "description": "thor",
+    "id" : "16ba98ec-b509-448b-9f60-5d16a1a58ad3",
+    "price": 5,
+    "discount" : 2, 
+    "unitInStock" :23
+  },
+  "genres": [
+    "5fd83a92-50db-4368-a213-3a75a0ec7f9b",
+    "e1d4f9ff-1e14-460d-991a-4c4caefdfcb0"
+  ],
+  "platforms": [
+    "a7b26772-e4ec-4f4b-a961-7b7c76cb1f88",
+    "b2d4f9cf-1e14-440d-991a-5c9caefcfb10"
+  ],
+  "publisher": "378f604d-6f7b-43c9-8729-df2a7b839ca1"
+} - Response Code: 204 - Response:  - TimeTaken: 154.5558 ms
+2025-10-04 00:21:16 - IP: ::1 - URL: http://localhost:5296/Games - Request: {
+   "game": {
+    "name": "thor",
+    "key": "thor",
+    "description": "thor",
+    "id" : "16ba98ec-b509-448b-9f60-5d16a1a58ad3",
+    "price": 5,
+    "discount" : 2, 
+    "unitInStock" :23
+  },
+  "genres": [
+    "aafec555-3e71-41aa-bd03-099b68b4ab09",
+    "f5a25c26-836c-4c1b-afcf-e58352eb606a"
+  ],
+  "platforms": [
+    "b2d4f9cf-1e14-440d-991a-5c9caefcfb10",
+    "b8a62eec-12e2-4675-9ac8-68d048c7a124"
+  ],
+  "publisher": "378f604d-6f7b-43c9-8729-df2a7b839ca1"
+} - Response Code: 204 - Response:  - TimeTaken: 2972.8164 ms
+2025-10-04 00:21:25 - IP: ::1 - URL: http://localhost:5296/publishers - Request:  - Response Code: 200 - Response: [{"id":"9e83cb44-dc7a-4186-bd81-0219fd31c6ac","companyName":"MegaQuest Inc","homePage":"https://megaquest.com","description":null},{"id":"a6d3b0b1-9f60-4b4c-9964-04f90e2b0db5","companyName":"IndieVentures","homePage":"https://indieventures.com","description":"Supporting small indie developers to bring their dreams to life."},{"id":"43a5d80e-197f-4b7d-8368-05486bfbe677","companyName":"Galactic Games","homePage":"https://galacticgames.net","description":"Specializing in immersive sci-fi and fantasy games."},{"id":"21c6c527-8ac1-4f0e-aa4f-115b8e965c63","companyName":"Retro Classics","homePage":"https://retroclassics.co","description":"Focused on reviving nostalgic classic games for modern platforms."},{"id":"8a79d1f0-c589-45dd-9a81-6e6db896c216","companyName":"Epic Visuals","homePage":"https://epicvisuals.com","description":"A leading publisher specializing in high-quality games with stunning visuals."},{"id":"fe2dfabe-b332-4192-87a4-895d5a01233b","companyName":"NextGen Studios","homePage":"https://nextgenstudios.com","description":"Creating the next generation of gaming experiences."},{"id":"5f26c321-63fe-488e-b057-9d587070e12a","companyName":"Pixel Entertainment","homePage":"https://pixelentertainment.io","description":"Indie game publisher known for innovative and creative titles."},{"id":"7281c672-1735-4ae6-8cc1-c1b7d8e62273","companyName":"Solar Gaming","homePage":"https://solargaming.co","description":"Delivering games that shine bright in the industry."},{"id":"0ae1d6b7-b5dc-4696-b4e4-cd8008bfbddd","companyName":"Fusion Worlds","homePage":null,"description":"Pioneers in merging augmented reality with gaming experiences."},{"id":"378f604d-6f7b-43c9-8729-df2a7b839ca1","companyName":"GreenLeaf Studios","homePage":"https://greenleafstudios.org","description":"Environmental awareness through gaming."}] - TimeTaken: 432.293 ms
+2025-10-04 00:21:27 - IP: ::1 - URL: http://localhost:5296/games - Request:  - Response Code: 200 - Response: [{"id":"aa5e78cf-a1ef-4921-8009-3b073d560d08","description":"kjdkdkjd","key":"batman","name":"batman","price":199,"discount":50,"unitInStock":4},{"id":"008722bd-0e25-4b07-930b-5d0758be87cd","description":"Some text","key":"capitan-america","name":"Capitan America","price":0,"discount":0,"unitInStock":0},{"id":"16ba98ec-b509-448b-9f60-5d16a1a58ad3","description":"thor","key":"thor","name":"thor","price":5,"discount":2,"unitInStock":23},{"id":"3b3891e1-3a87-4eb3-bae4-fbed3e75bfe6","description":"heroes","key":"spiderman","name":"spiderman","price":500,"discount":50,"unitInStock":8}] - TimeTaken: 202.0542 ms
+2025-10-04 00:21:34 - IP: ::1 - URL: http://localhost:5296/games/thor - Request:  - Response Code: 200 - Response: {"id":"16ba98ec-b509-448b-9f60-5d16a1a58ad3","description":"thor","key":"thor","name":"thor","price":5,"discount":2,"unitInStock":23} - TimeTaken: 129.1171 ms
+2025-10-04 00:21:35 - IP: ::1 - URL: http://localhost:5296/games/thor/File - Request:  - Response Code: 200 - Response: File downloading is started - TimeTaken: 291.2668 ms
+2025-10-04 00:21:35 - IP: ::1 - URL: http://localhost:5296/games/thor/publishers - Request:  - Response Code: 200 - Response: {"id":"8a79d1f0-c589-45dd-9a81-6e6db896c216","companyName":"Epic Visuals","homePage":"https://epicvisuals.com","description":"A leading publisher specializing in high-quality games with stunning visuals."} - TimeTaken: 354.7994 ms
+2025-10-04 00:21:35 - IP: ::1 - URL: http://localhost:5296/games/thor/platforms - Request:  - Response Code: 200 - Response: [{"id":"b2d4f9cf-1e14-440d-991a-5c9caefcfb10","type":"Console"},{"id":"b8a62eec-12e2-4675-9ac8-68d048c7a124","type":"Mobile"}] - TimeTaken: 684.9474 ms
+2025-10-04 00:21:35 - IP: ::1 - URL: http://localhost:5296/games/thor/genres - Request:  - Response Code: 200 - Response: [{"id":"aafec555-3e71-41aa-bd03-099b68b4ab09","name":"Adventure","parentGenreId":null},{"id":"f5a25c26-836c-4c1b-afcf-e58352eb606a","name":"animals2","parentGenreId":null}] - TimeTaken: 713.7385 ms
