@@ -285,7 +285,7 @@ public class GamesControllerTest
             mockIGameCommentsService.Object);
 
         //Act
-        var result = await controller.DeleteGameAsync(gameKey);
+        var result = await controller.DeleteGameByKeyAsync(gameKey);
 
         //Assert
         Assert.NotNull(result);
@@ -309,7 +309,7 @@ public class GamesControllerTest
             mockIGameCommentsService.Object);
 
         //Act
-        var result = await controller.DeleteGameAsync(wrongGameKey);
+        var result = await controller.DeleteGameByKeyAsync(wrongGameKey);
 
         // Assert
         Assert.NotNull(result);
