@@ -1,0 +1,18 @@
+﻿[
+  {
+    "id": "b8a62eec-12e2-4675-9ac8-68d048c7a124",
+    "type": "Mobile"
+  },
+  {
+    "id": "f310c3ac-534d-4c31-8aa4-2f837f0f870b",
+    "type": "Browser"
+  },
+  {
+    "id": "a7b26772-e4ec-4f4b-a961-7b7c76cb1f88",
+    "type": "Desktop"
+  },
+  {
+    "id": "b2d4f9cf-1e14-440d-991a-5c9caefcfb10",
+    "type": "Console"
+  }
+]

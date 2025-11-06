@@ -1,0 +1,72 @@
+﻿[
+  {
+    "id": "b1a62ebc-49e2-469b-8ac8-88d048b9a629",
+    "name": "Strategy"
+  },
+  {
+    "id": "e1d4f9ff-1e14-460d-991a-4c4caefdfcb0",
+    "name": "Sports"
+  },
+  {
+    "id": "82aea3eb-16d6-40a2-abd6-bc80985e623e",
+    "name": "Action"
+  },
+  {
+    "id": "aafec555-3e71-41aa-bd03-099b68b4ab09",
+    "name": "Adventure"
+  },
+  {
+    "id": "df11b0bc-90df-4c53-ac67-6d51535ea2a0",
+    "name": "RPG"
+  },
+  {
+    "id": "9dc48016-fa87-4ae3-8183-3ad7dd260101",
+    "name": "Arcade"
+  },
+
+  {
+    "id": "310c57cc-435d-4c31-9aa4-1d837e6b070b",
+    "name": "RTS",
+    "parentGenreId": "b1a62ebc-49e2-469b-8ac8-88d048b9a629"
+  },
+  {
+    "id": "65b26772-e4ec-4f4a-bb61-2b7c30ab6b88",
+    "name": "TBS",
+    "parentGenreId": "b1a62ebc-49e2-469b-8ac8-88d048b9a629"
+  },
+  {
+    "id": "f1f3e92c-608c-4d0b-a4e2-660cce1ec88e",
+    "name": "Races",
+    "parentGenreId": "e1d4f9ff-1e14-460d-991a-4c4caefdfcb0"
+  },
+  {
+    "id": "42cac72c-9142-4285-96ad-c843b098b40d",
+    "name": "Rally",
+    "parentGenreId": "e1d4f9ff-1e14-460d-991a-4c4caefdfcb0"
+  },
+  {
+    "id": "75c827ec-a477-4aa9-ad08-d6e73de5c72f",
+    "name": "Formula",
+    "parentGenreId": "e1d4f9ff-1e14-460d-991a-4c4caefdfcb0"
+  },
+  {
+    "id": "b612738a-676f-486f-91bc-69c59ea84f83",
+    "name": "Off-road",
+    "parentGenreId": "e1d4f9ff-1e14-460d-991a-4c4caefdfcb0"
+  },
+  {
+    "id": "3e86368c-50ae-4443-b652-6bfb401c38c0",
+    "name": "FPS",
+    "parentGenreId": "82aea3eb-16d6-40a2-abd6-bc80985e623e"
+  },
+  {
+    "id": "13c221b1-d25d-4b20-9aff-863d0e381c34",
+    "name": "TPS",
+    "parentGenreId": "82aea3eb-16d6-40a2-abd6-bc80985e623e"
+  },
+  {
+    "id": "e488c421-9b12-4e5c-a36e-7311e441e21f",
+    "name": "Puzzle & Skill",
+    "parentGenreId": "aafec555-3e71-41aa-bd03-099b68b4ab09"
+  }
+]

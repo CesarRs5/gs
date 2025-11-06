@@ -3162,7 +3162,7 @@ class CommentsComponent extends src_app_componetns_base_component__WEBPACK_IMPOR
     onSave(comment) {
         var _a, _b, _c, _d, _e;
         this.commentsService
-            .addComment(comment, this.gameKey, (_c = (_b = (_a = this.selectedComment) === null || _a === void 0 ? void 0 : _a.comment) === null || _b === void 0 ? void 0 : _b.id) !== null && _c !== void 0 ? _c : '', (_e = (_d = this.selectedComment) === null || _d === void 0 ? void 0 : _d.action) !== null && _e !== void 0 ? _e : '')
+            .addComment(comment, this.gameKey, (_c = (_b = (_a = this.selectedComment) === null || _a === void 0 ? void 0 : _a.comment) === null || _b === void 0 ? void 0 : _b.id) !== null && _c !== void 0 ? _c : null, (_e = (_d = this.selectedComment) === null || _d === void 0 ? void 0 : _d.action) !== null && _e !== void 0 ? _e : null)
             .subscribe((x) => {
             this.onSelectCancel();
             this.clearCommentInput.next();
