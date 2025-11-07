@@ -220,6 +220,6 @@ C:\Users\CesarReynoso\source\repos\game-store-v2-with-branches\Gamestore\obj\Deb
 C:\Users\CesarReynoso\source\repos\game-store-v2-with-branches\Gamestore\obj\Debug\net8.0\Gamestore.pdb
 C:\Users\CesarReynoso\source\repos\game-store-v2-with-branches\Gamestore\obj\Debug\net8.0\Gamestore.genruntimeconfig.cache
 C:\Users\CesarReynoso\source\repos\game-store-v2-with-branches\Gamestore\obj\Debug\net8.0\ref\Gamestore.dll
-C:\Users\CesarReynoso\source\repos\game-store-v2-with-branches\Gamestore\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
 C:\Users\CesarReynoso\source\repos\game-store-v2-with-branches\Gamestore\bin\Debug\net8.0\BannedUsers.json
 C:\Users\CesarReynoso\source\repos\game-store-v2-with-branches\Gamestore\bin\Debug\net8.0\BannedUser\users.json
+C:\Users\CesarReynoso\source\repos\game-store-v2-with-branches\Gamestore\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt

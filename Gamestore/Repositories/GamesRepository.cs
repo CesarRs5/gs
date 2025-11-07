@@ -6,6 +6,7 @@ using Gamestore.Dtos;
 using Gamestore.Interfaces;
 using Gamestore.Models;
 using Microsoft.EntityFrameworkCore;
+using Microsoft.IdentityModel.Tokens;
 
 namespace Gamestore.Repositories;
 
@@ -77,5 +78,41 @@ public class GamesRepository(DataContext context, IMapper mapper) : IGamesReposi
                 Discount = g.Discount,
             }).ToListAsync();
         return games;
+    }
+
+    public IQueryable<Game> GetGameFilterQueryable(FilteringParamsDto request)
+    {
+        var game = context.Games
+            .Include(g => g.GameGenres)
+            .Include(g => g.GamePlatforms)
+            .Include(g => g.Comments)
+            .AsQueryable();
+
+        if (request.Genres != null & request.Genres.Count >= 1)
+        {
+            game = game.Where(g => g.GameGenres != null && g.GameGenres.Any(gg => request.Genres.Contains(gg.GenreId)));
+        }
+
+        if (request.Platforms != null & request.Platforms.Count >= 1)
+        {
+            game = game.Where(g => g.GamePlatforms != null && g.GamePlatforms.Any(gg => request.Platforms.Contains(gg.PlatformId)));
+        }
+
+        if (request.Publishers != null & request.Publishers.Count >= 1)
+        {
+            game = game.Where(g => request.Publishers.Contains(g.PublisherId));
+        }
+
+        if (request.MaxPrice != null & request.MinPrice != null)
+        {
+            game = game.Where(g => g.Price >= request.MinPrice & g.Price <= request.MaxPrice);
+        }
+
+        if (!request.Name.IsNullOrEmpty() && request.Name.Length >= 3)
+        {
+            game = game.Where(g => g.Name.Contains(request.Name));
+        }
+
+        return game;
     }
 }

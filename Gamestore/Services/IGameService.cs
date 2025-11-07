@@ -17,7 +17,7 @@ public interface IGameService
 
     Task<string> DownloadGame(string key);
 
-    Task<List<GameResponseDto>> GetAllGamesAsync();
+    Task<PagedGameResponseDto> GetAllGamesAsync(FilteringParamsDto request);
 
     Task<List<NewGenreDto>> GetGenresByGameKey(string key);
 

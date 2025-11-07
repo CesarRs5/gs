@@ -20,6 +20,10 @@ public class Game
 
     public required Guid PublisherId { get; set; }
 
+    public required DateTime CreatedAt { get; set; } = DateTime.Now;
+
+    public required int ViewsCount { get; set; }
+
     // Navigation properties
     [JsonIgnore]
     public ICollection<GameGenre>? GameGenres { get; set; } = [];

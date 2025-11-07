@@ -82,10 +82,10 @@ public class GamesController(
     }
 
     [HttpGet]
-    public async Task<ActionResult<List<GameResponseDto>>> GetAllGamesAsync()
+    public async Task<ActionResult<PagedGameResponseDto>> GetAllGamesAsync([FromQuery] FilteringParamsDto request)
     {
-        var allGames = await gameService.GetAllGamesAsync();
-        return Ok(allGames);
+        var pagedGames = await gameService.GetAllGamesAsync(request);
+        return Ok(pagedGames);
     }
 
     [HttpGet("{key}/genres")]
@@ -143,5 +143,47 @@ public class GamesController(
     {
         var commentId = await gameCommentsService.DeleteCommentAsync(key, id);
         return Ok(commentId);
+    }
+
+    [HttpGet("pagination-options")]
+    public List<string> ShowPaginationsOptions()
+    {
+        List<string> options = [
+                "10",
+                "20",
+                "50",
+                "100",
+                "all",
+                ];
+
+        return options;
+    }
+
+    [HttpGet("sorting-options")]
+    public List<string> ShowSortingOptions()
+    {
+        List<string> options = [
+                "Most popular",
+                "Most commented",
+                "Price ASC",
+                "Price DESC",
+                "New"
+                ];
+
+        return options;
+    }
+
+    [HttpGet("publish-date-options")]
+    public List<string> ShowPublishDateOptions()
+    {
+        List<string> options = [
+                 "last week",
+                 "last month",
+                 "last year",
+                 "2 years",
+                 "3 years"
+                ];
+
+        return options;
     }
 }

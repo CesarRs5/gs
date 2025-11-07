@@ -11,7 +11,7 @@
         "projectName": "Gamestore",
         "projectPath": "C:\\Users\\CesarReynoso\\source\\repos\\game-store-v2-with-branches\\Gamestore\\Gamestore.csproj",
         "packagesPath": "C:\\Users\\CesarReynoso\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\CesarReynoso\\Source\\Repos\\game-store-v2-with-branches\\Gamestore\\obj\\",
+        "outputPath": "C:\\Users\\CesarReynoso\\source\\repos\\game-store-v2-with-branches\\Gamestore\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

@@ -20,4 +20,6 @@ public interface IGamesRepository
     Task<bool> GameExistsAsync(string name);
 
     Task<List<GameResponseDto>> GetGamesByPublisherId(Guid id);
+
+    IQueryable<Game> GetGameFilterQueryable(FilteringParamsDto request);
 }

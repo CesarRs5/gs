@@ -3243,7 +3243,7 @@ class CommentsComponent extends src_app_componetns_base_component__WEBPACK_IMPOR
     onSave(comment) {
         var _a, _b, _c, _d, _e;
         this.commentsService
-            .addComment(comment, this.gameKey, (_c = (_b = (_a = this.selectedComment) === null || _a === void 0 ? void 0 : _a.comment) === null || _b === void 0 ? void 0 : _b.id) !== null && _c !== void 0 ? _c : '', (_e = (_d = this.selectedComment) === null || _d === void 0 ? void 0 : _d.action) !== null && _e !== void 0 ? _e : '')
+            .addComment(comment, this.gameKey, (_c = (_b = (_a = this.selectedComment) === null || _a === void 0 ? void 0 : _a.comment) === null || _b === void 0 ? void 0 : _b.id) !== null && _c !== void 0 ? _c : null, (_e = (_d = this.selectedComment) === null || _d === void 0 ? void 0 : _d.action) !== null && _e !== void 0 ? _e : null)
             .subscribe((x) => {
             this.onSelectCancel();
             this.clearCommentInput.next();
@@ -3823,7 +3823,7 @@ let FilterWrapperComponent = class FilterWrapperComponent extends src_app_compon
             datePublishing: [(_d = params['datePublishing']) !== null && _d !== void 0 ? _d : ''],
             sort: [(_e = params['sort']) !== null && _e !== void 0 ? _e : ''],
             page: [Number.parseInt((_f = params['page']) !== null && _f !== void 0 ? _f : this.currentPage.toString())],
-            pageCount: [(_g = params['pageCount']) !== null && _g !== void 0 ? _g : ''],
+            pageCount: [(_g = params['pageCount']) !== null && _g !== void 0 ? _g : 10],
         });
         this.genreItems = this.genres.map((x) => x.name);
         this.platformItems = this.platforms.map((x) => x.type);

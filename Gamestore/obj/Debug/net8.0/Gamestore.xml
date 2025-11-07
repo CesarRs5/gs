@@ -88,5 +88,17 @@
         <member name="M:Gamestore.Data.CommentsSetup.BuildTargetModel(Microsoft.EntityFrameworkCore.ModelBuilder)">
             <inheritdoc />
         </member>
+        <member name="T:Gamestore.Data.DateandViews">
+            <inheritdoc />
+        </member>
+        <member name="M:Gamestore.Data.DateandViews.Up(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:Gamestore.Data.DateandViews.Down(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:Gamestore.Data.DateandViews.BuildTargetModel(Microsoft.EntityFrameworkCore.ModelBuilder)">
+            <inheritdoc />
+        </member>
     </members>
 </doc>

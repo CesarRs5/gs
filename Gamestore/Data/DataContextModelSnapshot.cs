@@ -57,6 +57,9 @@ namespace Gamestore.Data
                         .ValueGeneratedOnAdd()
                         .HasColumnType("uniqueidentifier");
 
+                    b.Property<DateTime>("CreatedAt")
+                        .HasColumnType("datetime2");
+
                     b.Property<string>("Description")
                         .HasColumnType("nvarchar(max)");
 
@@ -78,6 +81,9 @@ namespace Gamestore.Data
                         .HasColumnType("uniqueidentifier");
 
                     b.Property<int>("UnitInStock")
+                        .HasColumnType("int");
+
+                    b.Property<int>("ViewsCount")
                         .HasColumnType("int");
 
                     b.HasKey("Id");

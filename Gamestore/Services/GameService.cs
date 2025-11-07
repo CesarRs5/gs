@@ -4,6 +4,7 @@ using Gamestore.Exceptions;
 using Gamestore.Extension;
 using Gamestore.Interfaces;
 using Gamestore.Models;
+using Microsoft.EntityFrameworkCore;
 using Microsoft.IdentityModel.Tokens;
 
 namespace Gamestore.Services;
@@ -41,6 +42,7 @@ public class GameService(
     {
         var game = await gameRepo.GetGameByKeyAsync(key)
             ?? throw new NotFoundException($"The game with key '{key}' could not be found. Please verify the game key and try again.");
+        game.ViewsCount++;
         var gameResponse = new GameResponseDto
         {
             Id = game.Id,
@@ -51,6 +53,7 @@ public class GameService(
             UnitInStock = game.UnitInStock,
             Discount = game.Discount,
         };
+        await unitOfWork.SaveChangesAsync();
         return gameResponse;
     }
 
@@ -111,11 +114,32 @@ public class GameService(
         return gameFile;
     }
 
-    public async Task<List<GameResponseDto>> GetAllGamesAsync()
+    public async Task<PagedGameResponseDto> GetAllGamesAsync(FilteringParamsDto request)
     {
-        var allGames = await gameRepo.GetAllGames();
+        var filteredGames = await unitOfWork.GamesRepo.GetGameFilterQueryable(request).ToListAsync();
+        filteredGames = SelectSortingOption(filteredGames, request);
+        var gameResponse = filteredGames.Select(g => new GameResponseDto
+        {
+            Name = g.Name,
+            Id = g.Id,
+            Description = g.Description,
+            Key = g.Key,
+            Price = g.Price,
+            Discount = g.Discount,
+            UnitInStock = g.UnitInStock,
+        }).ToList();
 
-        return allGames;
+        var totalPages = (int)Math.Ceiling((decimal)gameResponse.Count / request.PageCount);
+        var gamesPerPage = gameResponse.Skip((request.Page - 1) * request.PageCount)
+            .Take(request.PageCount).ToList();
+        var games = new PagedGameResponseDto
+        {
+            Games = gamesPerPage,
+            TotalPages = totalPages,
+            CurrentPage = request.Page,
+        };
+
+        return games;
     }
 
     public async Task<List<NewGenreDto>> GetGenresByGameKey(string key)
@@ -149,6 +173,64 @@ public class GameService(
                 "Please double-check and try again! ");
     }
 
+    private static List<Game> SelectSortingOption(List<Game> games, FilteringParamsDto request)
+    {
+        if (request.Sort != null)
+        {
+            switch (request.Sort)
+            {
+                case "Most popular":
+                    games = SortByPopularity(games);
+                    return games;
+                case "Most Commented":
+                    games = SortByMostComment(games);
+                    return games;
+                case "Price ASC":
+                    games = SortByCheapest(games);
+                    return games;
+                case "Price DESC":
+                    games = SortByMostExpensive(games);
+                    return games;
+                case "New":
+                    games = SortByDate(games);
+                    return games;
+                default: return games;
+            }
+        }
+
+        return games;
+    }
+
+    private static List<Game> SortByPopularity(List<Game> games)
+    {
+        games = [.. games.OrderByDescending(g => g.ViewsCount)];
+        return games;
+    }
+
+    private static List<Game> SortByDate(List<Game> games)
+    {
+        games = [.. games.OrderByDescending(g => g.CreatedAt)];
+        return games;
+    }
+
+    private static List<Game> SortByMostComment(List<Game> games)
+    {
+        games = [.. games.OrderByDescending(g => g.Comments.Count)];
+        return games;
+    }
+
+    private static List<Game> SortByMostExpensive(List<Game> games)
+    {
+        games = [.. games.OrderByDescending(g => g.Price)];
+        return games;
+    }
+
+    private static List<Game> SortByCheapest(List<Game> games)
+    {
+        games = [.. games.OrderBy(g => g.Price)];
+        return games;
+    }
+
     private async Task<Game> RequestToGame(NewGameRequest game, Guid gameGuid)
     {
         if (await gameRepo.GameExistsAsync(game.Game.Name))
@@ -171,6 +253,8 @@ public class GameService(
             UnitInStock = game.Game.UnitInStock,
             Discount = game.Game.Discount,
             PublisherId = game.Publisher,
+            CreatedAt = DateTime.Now,
+            ViewsCount = 0,
         };
 
         return newGame;
