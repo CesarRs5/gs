@@ -29,6 +29,8 @@ public class GamesRepositoryTest
                 UnitInStock = 1,
                 Discount = 1,
                 PublisherId = Guid.NewGuid(),
+                ViewsCount = 1,
+                CreatedAt = DateTime.Now,
             }
             ).ToList();
         await context.Games.AddRangeAsync(games);
@@ -58,6 +60,8 @@ public class GamesRepositoryTest
                 UnitInStock = 1,
                 Discount = 1,
                 PublisherId = Guid.NewGuid(),
+                ViewsCount = 1,
+                CreatedAt = DateTime.Now,
             }
             ).ToList();
         await context.Games.AddRangeAsync(games);
@@ -88,6 +92,8 @@ public class GamesRepositoryTest
                 UnitInStock = 1,
                 Discount = 1,
                 PublisherId = Guid.NewGuid(),
+                ViewsCount = 1,
+                CreatedAt = DateTime.Now,
             }
             ).ToList();
         await context.Games.AddRangeAsync(games);
@@ -119,6 +125,8 @@ public class GamesRepositoryTest
                 UnitInStock = 1,
                 Discount = 1,
                 PublisherId = Guid.NewGuid(),
+                ViewsCount = 1,
+                CreatedAt = DateTime.Now,
             }
             ).ToList();
         await context.Games.AddRangeAsync(games);
@@ -150,6 +158,8 @@ public class GamesRepositoryTest
                 UnitInStock = game.UnitInStock,
                 Discount = game.Discount,
                 PublisherId = Guid.NewGuid(),
+                ViewsCount = 1,
+                CreatedAt = DateTime.Now,
             }
             ).ToList();
         await context.Games.AddRangeAsync(games);

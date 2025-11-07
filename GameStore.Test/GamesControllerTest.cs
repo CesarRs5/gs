@@ -20,14 +20,14 @@ public class GamesControllerTest
         var mockGameService = new Mock<IGameService>();
         var mockOrderGamesService = new Mock<IOrderGamesService>();
         var mockIGameCommentsService = new Mock<IGameCommentsService>();
-        mockGameService.Setup(n => n.GetAllGamesAsync())
-            .ReturnsAsync(MockGameData.GetMockGames());
+        mockGameService.Setup(n => n.GetAllGamesAsync(MockFilterRequest.GetFilterParams()))
+            .ReturnsAsync(MockPagedGamesResponse.GetPagedGames());
         var controller = new GamesController(
             mockGameService.Object,
             mockOrderGamesService.Object,
             mockIGameCommentsService.Object);
 
-        var games = await controller.GetAllGamesAsync();
+        var games = await controller.GetAllGamesAsync(MockFilterRequest.GetFilterParams());
 
         Assert.NotNull(games);
         var result = Assert.IsType<OkObjectResult>(games.Result);
@@ -71,6 +71,8 @@ public class GamesControllerTest
             UnitInStock = newGameRequest.Game.UnitInStock,
             Discount = newGameRequest.Game.Discount,
             PublisherId = Guid.NewGuid(),
+            CreatedAt = DateTime.Now,
+            ViewsCount = 1,
         };
 
         var mockGameService = new Mock<IGameService>();

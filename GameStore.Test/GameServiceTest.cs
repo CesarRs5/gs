@@ -45,6 +45,8 @@ public class GameServiceTest
             UnitInStock = newGameRequest.Game.UnitInStock,
             Discount = newGameRequest.Game.Discount,
             PublisherId = newGameRequest.Publisher,
+            CreatedAt = DateTime.Now,
+            ViewsCount = 2,
 
         };
 
@@ -93,6 +95,8 @@ public class GameServiceTest
             UnitInStock = 1,
             Discount = 1,
             PublisherId = Guid.NewGuid(),
+            CreatedAt = DateTime.Now,
+            ViewsCount = 2,
         };
         var mockGameRepo = new Mock<IGamesRepository>();
         var mockUnitOfWork = new Mock<IUnitOfWork>();
@@ -128,6 +132,8 @@ public class GameServiceTest
             UnitInStock = 1,
             Discount = 1,
             PublisherId = Guid.NewGuid(),
+            CreatedAt = DateTime.Now,
+            ViewsCount = 2,
         };
         var mockGameRepo = new Mock<IGamesRepository>();
         var mockUnitOfWork = new Mock<IUnitOfWork>();
@@ -190,6 +196,8 @@ public class GameServiceTest
             UnitInStock = 1,
             Discount = 1,
             PublisherId = Guid.NewGuid(),
+            CreatedAt = DateTime.Now,
+            ViewsCount = 2,
         };
         var mockGameRepo = new Mock<IGamesRepository>();
         var mockUnitOfWork = new Mock<IUnitOfWork>();
@@ -229,11 +237,11 @@ public class GameServiceTest
             mockUnitOfWork.Object,
             mockGameGenresService.Object,
             mockGamePlatformsService.Object);
-        var result = await gameService.GetAllGamesAsync();
+        var result = await gameService.GetAllGamesAsync(MockFilterRequest.GetFilterParams());
 
         Assert.NotNull(result);
-        Assert.IsType<List<GameResponseDto>>(result);
-        Assert.Equal(4, result.Count);
+        Assert.IsType<GameResponseDto>(result);
+        Assert.Equal(4, result.Games.Count);
     }
 
     [Fact]
@@ -258,6 +266,8 @@ public class GameServiceTest
             UnitInStock = 1,
             Discount = 1,
             PublisherId = Guid.NewGuid(),
+            CreatedAt = DateTime.Now,
+            ViewsCount = 2,
         };
 
         var mockGameRepo = new Mock<IGamesRepository>();
@@ -307,6 +317,8 @@ public class GameServiceTest
             UnitInStock = 3,
             Discount = 0,
             PublisherId = Guid.NewGuid(),
+            CreatedAt = DateTime.Now,
+            ViewsCount = 2,
         };
 
         var mockGameRepo = new Mock<IGamesRepository>();
