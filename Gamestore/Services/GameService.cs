@@ -50,7 +50,6 @@ public class GameService(
                 " Please check the key and try again, or contact support if you need help");
             game.ViewsCount++;
             await unitOfWork.GamesRepo.AddGameAsync(game);
-
         }
         else
         {
