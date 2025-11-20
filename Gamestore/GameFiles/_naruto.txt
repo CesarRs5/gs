@@ -1,0 +1,1 @@
+{"Id":"135e4033-9d68-4eb1-b35a-0b0d4049f518","Name":"naruto","Key":"naruto","Description":"naruto","Price":500,"UnitInStock":50,"Discount":200,"PublisherId":"8a79d1f0-c589-45dd-9a81-6e6db896c216","Publisher":null,"Comments":[]}

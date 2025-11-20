@@ -1,0 +1,1 @@
+{"Id":"8d6cebd9-6f9a-42d0-a9ef-560e0f35e263","Name":"Pavlova","Key":"pavlova","Description":null,"Price":17.45,"UnitInStock":29,"Discount":0,"PublisherId":"00000000-0000-0000-0000-000000000000","CreatedAt":"2025-11-16T15:47:33.5956292-06:00","ViewsCount":1,"Publisher":null,"Comments":[]}

@@ -1,0 +1,168 @@
+=== Exception Details ===
+Path: /Games
+Exception Type: System.FormatException
+Message: Unrecognized Guid format.
+Stack Trace:    at System.Guid.GuidResult.SetFailure(ParseFailure failureKind)
+   at System.Guid.TryParseGuid(ReadOnlySpan`1 guidString, GuidResult& result)
+   at System.Guid.Parse(ReadOnlySpan`1 input)
+   at System.Guid.Parse(String input)
+   at Gamestore.Helpers.EntitiesMapper.MapMongoProducts(List`1 products) in C:\Users\CesarReynoso\source\repos\game-store-v2-with-branches\Gamestore\Helpers\EntitiesMapper.cs:line 13
+   at Gamestore.Services.GameService.GetAllGamesAsync(FilteringParamsDto request) in C:\Users\CesarReynoso\source\repos\game-store-v2-with-branches\Gamestore\Services\GameService.cs:line 122
+   at Gamestore.Controllers.GamesController.GetAllGamesAsync(FilteringParamsDto request) in C:\Users\CesarReynoso\source\repos\game-store-v2-with-branches\Gamestore\Controllers\GamesController.cs:line 88
+   at lambda_method111(Closure, Object)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.AwaitableObjectResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Gamestore.Middlewares.RequestLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\CesarReynoso\source\repos\game-store-v2-with-branches\Gamestore\Middlewares\RequestLoggingMiddleware.cs:line 29
+   at Gamestore.Middlewares.AddGamesHeaderMiddleware.InvokeAsync(HttpContext context) in C:\Users\CesarReynoso\source\repos\game-store-v2-with-branches\Gamestore\Middlewares\AddGamesHeaderMiddleware.cs:line 30
+   at Microsoft.AspNetCore.ResponseCaching.ResponseCachingMiddleware.Invoke(HttpContext httpContext)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl.<Invoke>g__Awaited|10_0(ExceptionHandlerMiddlewareImpl middleware, HttpContext context, Task task)
+=======================
+
+=== Exception Details ===
+Path: /Games
+Exception Type: System.FormatException
+Message: Unrecognized Guid format.
+Stack Trace:    at System.Guid.GuidResult.SetFailure(ParseFailure failureKind)
+   at System.Guid.TryParseGuid(ReadOnlySpan`1 guidString, GuidResult& result)
+   at System.Guid.Parse(ReadOnlySpan`1 input)
+   at System.Guid.Parse(String input)
+   at Gamestore.Helpers.EntitiesMapper.MapMongoProducts(List`1 products) in C:\Users\CesarReynoso\source\repos\game-store-v2-with-branches\Gamestore\Helpers\EntitiesMapper.cs:line 13
+   at Gamestore.Services.GameService.GetAllGamesAsync(FilteringParamsDto request) in C:\Users\CesarReynoso\source\repos\game-store-v2-with-branches\Gamestore\Services\GameService.cs:line 122
+   at Gamestore.Controllers.GamesController.GetAllGamesAsync(FilteringParamsDto request) in C:\Users\CesarReynoso\source\repos\game-store-v2-with-branches\Gamestore\Controllers\GamesController.cs:line 88
+   at lambda_method111(Closure, Object)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.AwaitableObjectResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Gamestore.Middlewares.RequestLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\CesarReynoso\source\repos\game-store-v2-with-branches\Gamestore\Middlewares\RequestLoggingMiddleware.cs:line 29
+   at Gamestore.Middlewares.AddGamesHeaderMiddleware.InvokeAsync(HttpContext context) in C:\Users\CesarReynoso\source\repos\game-store-v2-with-branches\Gamestore\Middlewares\AddGamesHeaderMiddleware.cs:line 30
+   at Microsoft.AspNetCore.ResponseCaching.ResponseCachingMiddleware.Invoke(HttpContext httpContext)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl.<Invoke>g__Awaited|10_0(ExceptionHandlerMiddlewareImpl middleware, HttpContext context, Task task)
+=======================
+
+=== Exception Details ===
+Path: /Games
+Exception Type: System.FormatException
+Message: Unrecognized Guid format.
+Stack Trace:    at System.Guid.GuidResult.SetFailure(ParseFailure failureKind)
+   at System.Guid.TryParseGuid(ReadOnlySpan`1 guidString, GuidResult& result)
+   at System.Guid.Parse(ReadOnlySpan`1 input)
+   at System.Guid.Parse(String input)
+   at Gamestore.Helpers.EntitiesMapper.MapMongoProducts(List`1 products) in C:\Users\CesarReynoso\source\repos\game-store-v2-with-branches\Gamestore\Helpers\EntitiesMapper.cs:line 13
+   at Gamestore.Services.GameService.GetAllGamesAsync(FilteringParamsDto request) in C:\Users\CesarReynoso\source\repos\game-store-v2-with-branches\Gamestore\Services\GameService.cs:line 122
+   at Gamestore.Controllers.GamesController.GetAllGamesAsync(FilteringParamsDto request) in C:\Users\CesarReynoso\source\repos\game-store-v2-with-branches\Gamestore\Controllers\GamesController.cs:line 88
+   at lambda_method111(Closure, Object)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.AwaitableObjectResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Gamestore.Middlewares.RequestLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\CesarReynoso\source\repos\game-store-v2-with-branches\Gamestore\Middlewares\RequestLoggingMiddleware.cs:line 29
+   at Gamestore.Middlewares.AddGamesHeaderMiddleware.InvokeAsync(HttpContext context) in C:\Users\CesarReynoso\source\repos\game-store-v2-with-branches\Gamestore\Middlewares\AddGamesHeaderMiddleware.cs:line 30
+   at Microsoft.AspNetCore.ResponseCaching.ResponseCachingMiddleware.Invoke(HttpContext httpContext)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl.<Invoke>g__Awaited|10_0(ExceptionHandlerMiddlewareImpl middleware, HttpContext context, Task task)
+=======================
+
+=== Exception Details ===
+Path: /Games
+Exception Type: System.FormatException
+Message: Unrecognized Guid format.
+Stack Trace:    at System.Guid.GuidResult.SetFailure(ParseFailure failureKind)
+   at System.Guid.TryParseGuid(ReadOnlySpan`1 guidString, GuidResult& result)
+   at System.Guid.Parse(ReadOnlySpan`1 input)
+   at System.Guid.Parse(String input)
+   at Gamestore.Helpers.EntitiesMapper.MapMongoProducts(List`1 products) in C:\Users\CesarReynoso\source\repos\game-store-v2-with-branches\Gamestore\Helpers\EntitiesMapper.cs:line 13
+   at Gamestore.Services.GameService.GetAllGamesAsync(FilteringParamsDto request) in C:\Users\CesarReynoso\source\repos\game-store-v2-with-branches\Gamestore\Services\GameService.cs:line 122
+   at Gamestore.Controllers.GamesController.GetAllGamesAsync(FilteringParamsDto request) in C:\Users\CesarReynoso\source\repos\game-store-v2-with-branches\Gamestore\Controllers\GamesController.cs:line 88
+   at lambda_method111(Closure, Object)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.AwaitableObjectResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Gamestore.Middlewares.RequestLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\CesarReynoso\source\repos\game-store-v2-with-branches\Gamestore\Middlewares\RequestLoggingMiddleware.cs:line 29
+   at Gamestore.Middlewares.AddGamesHeaderMiddleware.InvokeAsync(HttpContext context) in C:\Users\CesarReynoso\source\repos\game-store-v2-with-branches\Gamestore\Middlewares\AddGamesHeaderMiddleware.cs:line 30
+   at Microsoft.AspNetCore.ResponseCaching.ResponseCachingMiddleware.Invoke(HttpContext httpContext)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl.<Invoke>g__Awaited|10_0(ExceptionHandlerMiddlewareImpl middleware, HttpContext context, Task task)
+=======================
+
+=== Exception Details ===
+Path: /Games
+Exception Type: System.FormatException
+Message: Unrecognized Guid format.
+Stack Trace:    at System.Guid.GuidResult.SetFailure(ParseFailure failureKind)
+   at System.Guid.TryParseGuid(ReadOnlySpan`1 guidString, GuidResult& result)
+   at System.Guid.Parse(ReadOnlySpan`1 input)
+   at System.Guid.Parse(String input)
+   at Gamestore.Helpers.EntitiesMapper.MapMongoProducts(List`1 products) in C:\Users\CesarReynoso\source\repos\game-store-v2-with-branches\Gamestore\Helpers\EntitiesMapper.cs:line 13
+   at Gamestore.Services.GameService.GetAllGamesAsync(FilteringParamsDto request) in C:\Users\CesarReynoso\source\repos\game-store-v2-with-branches\Gamestore\Services\GameService.cs:line 122
+   at Gamestore.Controllers.GamesController.GetAllGamesAsync(FilteringParamsDto request) in C:\Users\CesarReynoso\source\repos\game-store-v2-with-branches\Gamestore\Controllers\GamesController.cs:line 88
+   at lambda_method111(Closure, Object)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.AwaitableObjectResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Gamestore.Middlewares.RequestLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\CesarReynoso\source\repos\game-store-v2-with-branches\Gamestore\Middlewares\RequestLoggingMiddleware.cs:line 29
+   at Gamestore.Middlewares.AddGamesHeaderMiddleware.InvokeAsync(HttpContext context) in C:\Users\CesarReynoso\source\repos\game-store-v2-with-branches\Gamestore\Middlewares\AddGamesHeaderMiddleware.cs:line 30
+   at Microsoft.AspNetCore.ResponseCaching.ResponseCachingMiddleware.Invoke(HttpContext httpContext)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl.<Invoke>g__Awaited|10_0(ExceptionHandlerMiddlewareImpl middleware, HttpContext context, Task task)
+=======================
+
+=== Exception Details ===
+Path: /Games
+Exception Type: System.FormatException
+Message: Unrecognized Guid format.
+Stack Trace:    at System.Guid.GuidResult.SetFailure(ParseFailure failureKind)
+   at System.Guid.TryParseGuid(ReadOnlySpan`1 guidString, GuidResult& result)
+   at System.Guid.Parse(ReadOnlySpan`1 input)
+   at System.Guid.Parse(String input)
+   at Gamestore.Helpers.EntitiesMapper.MapMongoProducts(List`1 products) in C:\Users\CesarReynoso\source\repos\game-store-v2-with-branches\Gamestore\Helpers\EntitiesMapper.cs:line 13
+   at Gamestore.Services.GameService.GetAllGamesAsync(FilteringParamsDto request) in C:\Users\CesarReynoso\source\repos\game-store-v2-with-branches\Gamestore\Services\GameService.cs:line 122
+   at Gamestore.Controllers.GamesController.GetAllGamesAsync(FilteringParamsDto request) in C:\Users\CesarReynoso\source\repos\game-store-v2-with-branches\Gamestore\Controllers\GamesController.cs:line 88
+   at lambda_method111(Closure, Object)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.AwaitableObjectResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Gamestore.Middlewares.RequestLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\CesarReynoso\source\repos\game-store-v2-with-branches\Gamestore\Middlewares\RequestLoggingMiddleware.cs:line 29
+   at Gamestore.Middlewares.AddGamesHeaderMiddleware.InvokeAsync(HttpContext context) in C:\Users\CesarReynoso\source\repos\game-store-v2-with-branches\Gamestore\Middlewares\AddGamesHeaderMiddleware.cs:line 30
+   at Microsoft.AspNetCore.ResponseCaching.ResponseCachingMiddleware.Invoke(HttpContext httpContext)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl.<Invoke>g__Awaited|10_0(ExceptionHandlerMiddlewareImpl middleware, HttpContext context, Task task)
+=======================
+

@@ -1,0 +1,1 @@
+{"Id":"db3b9c07-6cf7-4528-9e9c-4806e000170d","Name":"Chang","Key":"chang","Description":null,"Price":19,"UnitInStock":17,"Discount":0,"PublisherId":"7acba461-5187-4357-9053-2aa5c752675c","CreatedAt":"2025-11-19T19:58:43.4147414-06:00","ViewsCount":1,"Publisher":null,"Comments":[]}

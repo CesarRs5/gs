@@ -1,0 +1,1 @@
+{"Id":"6cf54fa5-9a5e-46ee-84c7-9a72805f3c79","Name":"Mishi Kobe Niku","Key":"mishi-kobe-niku","Description":null,"Price":97,"UnitInStock":29,"Discount":1,"PublisherId":"00000000-0000-0000-0000-000000000000","CreatedAt":"2025-11-14T00:59:44.1505332-06:00","ViewsCount":0,"Publisher":null,"Comments":[]}

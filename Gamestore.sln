@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36221.1
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Gamestore", "Gamestore\Gamestore.csproj", "{FA623482-8B32-4B30-8E33-1D6D4B85C4BF}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GameStore.Test", "GameStore.Test\GameStore.Test.csproj", "{1F55B513-EB55-4476-BF40-D5F0748A5C13}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{FA623482-8B32-4B30-8E33-1D6D4B85C4BF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FA623482-8B32-4B30-8E33-1D6D4B85C4BF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FA623482-8B32-4B30-8E33-1D6D4B85C4BF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FA623482-8B32-4B30-8E33-1D6D4B85C4BF}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1F55B513-EB55-4476-BF40-D5F0748A5C13}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1F55B513-EB55-4476-BF40-D5F0748A5C13}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1F55B513-EB55-4476-BF40-D5F0748A5C13}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1F55B513-EB55-4476-BF40-D5F0748A5C13}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {D871A22E-A207-465A-A15C-C13D3FFF75DC}
+	EndGlobalSection
+EndGlobal

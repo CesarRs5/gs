@@ -1,0 +1,23 @@
+=== Exception Details ===
+Path: /Publishers/Solarkj%20Gaming/games
+Exception Type: Gamestore.Exceptions.NotFoundException
+Message: Sorry, we couldn’t find a publisher with that company name. Please double-check and try again!
+Stack Trace:    at Gamestore.Services.PublishersService.GetPublisherByCompanyName(String companyName) in C:\Users\CesarReynoso\source\repos\game-store-v2-with-branches\Gamestore\Services\PublishersService.cs:line 28
+   at Gamestore.Services.PublishersService.GetGamesByPublisherCompanyName(String companyName) in C:\Users\CesarReynoso\source\repos\game-store-v2-with-branches\Gamestore\Services\PublishersService.cs:line 48
+   at Gamestore.Controllers.PublishersController.GetGamesByPublisherCompanyNameAsync(String companyName) in C:\Users\CesarReynoso\source\repos\game-store-v2-with-branches\Gamestore\Controllers\PublishersController.cs:line 65
+   at lambda_method88(Closure, Object)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.AwaitableObjectResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Gamestore.Middlewares.RequestLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\CesarReynoso\source\repos\game-store-v2-with-branches\Gamestore\Middlewares\RequestLoggingMiddleware.cs:line 28
+   at Gamestore.Middlewares.AddGamesHeaderMiddleware.InvokeAsync(HttpContext context) in C:\Users\CesarReynoso\source\repos\game-store-v2-with-branches\Gamestore\Middlewares\AddGamesHeaderMiddleware.cs:line 30
+   at Microsoft.AspNetCore.ResponseCaching.ResponseCachingMiddleware.Invoke(HttpContext httpContext)
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl.<Invoke>g__Awaited|10_0(ExceptionHandlerMiddlewareImpl middleware, HttpContext context, Task task)
+=======================
+

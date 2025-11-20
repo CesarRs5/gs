@@ -1,0 +1,17 @@
+2025-09-08 20:21:01 - IP: ::1 - URL: https://localhost:7072/games/NewgameKey2-1/genres - Request:  - Response Code: 200 - Response: [{"id":"aafec555-3e71-41aa-bd03-099b68b4ab09","name":"Adventure","parentGenreId":null}] - TimeTaken: 959.1997 ms
+2025-09-08 20:21:19 - IP: ::1 - URL: https://localhost:7072/Games - Request:  - Response Code: 200 - Response: [{"id":"52def343-9305-45d1-8675-6715781a186d","description":"Some text","key":"NewgameKey2-1","name":"NewAdventure2-1 game name"},{"id":"1de385a5-2cf7-45d8-bf91-7934c425eb82","description":"Some text","key":"adventure7-game-name","name":"Adventure7 game name"},{"id":"4ef28783-baf3-4c4e-9430-a2e4811a8299","description":"Some text","key":"adventure4-game-name","name":"Adventure4 game name"},{"id":"ceea9204-bfcc-477a-a787-a41cd9d9c3b3","description":"Some text","key":"gameKey","name":"Adventure game name"},{"id":"7e03317e-5bfa-43f4-9c21-a6a2817df08a","description":"Some text","key":"adventure112-game-name","name":"Adventure112 game name"}] - TimeTaken: 222.883 ms
+2025-09-08 20:22:12 - IP: ::1 - URL: https://localhost:7072/games/adventure7-game-name/genres - Request:  - Response Code: 200 - Response: [{"id":"b1a62ebc-49e2-469b-8ac8-88d048b9a629","name":"Strategy","parentGenreId":null}] - TimeTaken: 78.2949 ms
+2025-09-08 20:45:59 - IP: ::1 - URL: https://localhost:7072/Games - Request: {
+   "game": {
+    "name": "Adventure116 game name",
+    "key": "",
+    "description": "Some text"
+  },
+  "genres": [
+    "b1a62ebc-49e2-469b-8ac8-88d048b9a629"
+  ],
+  "platforms": [
+    "b2d4f9cf-1e14-440d-991a-5c9caefcfb10",
+    "a7b26772-e4ec-4f4b-a961-7b7c76cb1f88" 
+  ]
+} - Response Code: 200 - Response: {"id":"3bda53d4-ae9a-4755-a153-ec833b131753","name":"Adventure116 game name","key":"adventure116-game-name","description":"Some text"} - TimeTaken: 12421.7661 ms

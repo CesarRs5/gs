@@ -1,0 +1,1 @@
+{"Id":"edf2f307-dcad-4a7c-a18b-0d99ee6e28f8","Name":"Mile Morales2","Key":"mile-morales2","Description":"Some text","Price":500,"UnitInStock":50,"Discount":50,"PublisherId":"21c6c527-8ac1-4f0e-aa4f-115b8e965c63","CreatedAt":"2025-11-14T19:29:50.7410613","ViewsCount":1,"Publisher":null,"Comments":[]}

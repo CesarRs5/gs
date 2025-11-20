@@ -1,0 +1,1 @@
+{"Id":"76c2898b-169f-462a-a198-09fc55f1e718","Name":"Genen Shouyu","Key":"genen-shouyu","Description":null,"Price":15.5,"UnitInStock":39,"Discount":0,"PublisherId":"00000000-0000-0000-0000-000000000000","CreatedAt":"2025-11-16T16:19:41.1703845-06:00","ViewsCount":1,"Publisher":null,"Comments":[]}

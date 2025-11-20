@@ -1,0 +1,99 @@
+2025-09-23 18:41:36 - IP: ::1 - URL: https://localhost:7072/games/adventure1-game-name/publishers - Request:  - Response Code: 200 - Response: {"id":"7281c672-1735-4ae6-8cc1-c1b7d8e62273","companyName":"Solar Gaming","homePage":"https://solargaming.co","description":"Delivering games that shine bright in the industry."} - TimeTaken: 620.5567 ms
+2025-09-23 18:41:44 - IP: ::1 - URL: https://localhost:7072/games/adventure117-game-name/publishers - Request:  - Response Code: 200 - Response: {"id":"7281c672-1735-4ae6-8cc1-c1b7d8e62273","companyName":"Solar Gaming","homePage":"https://solargaming.co","description":"Delivering games that shine bright in the industry."} - TimeTaken: 191.7579 ms
+2025-09-23 20:46:47 - IP: ::1 - URL: https://localhost:7072/platforms - Request: {
+  "platform": {
+    "type": "PS5"
+  }
+}
+ - Response Code: 200 - Response: {"id":"a089ca44-63d8-4484-9666-5e03801ec5a7","type":"PS5","gamePlatforms":[]} - TimeTaken: 1013.0808 ms
+2025-09-23 20:47:07 - IP: ::1 - URL: https://localhost:7072/platforms - Request: {
+  "platform": {
+    "type": ""
+  }
+}
+ - Response Code: 200 - Response: {"id":"a7f9f085-367c-4b79-a32b-c0560e7e48aa","type":"","gamePlatforms":[]} - TimeTaken: 216.5142 ms
+2025-09-23 20:51:11 - IP: ::1 - URL: https://localhost:7072/platforms - Request: {
+  "platform": {
+    "type": ""
+  }
+}
+ - Response Code: 400 - Response: {"targetSite":null,"message":"kskjdk","data":{},"innerException":null,"helpLink":null,"source":null,"hResult":-2146233088,"stackTrace":null} - TimeTaken: 410.8293 ms
+2025-09-23 20:52:38 - IP: ::1 - URL: https://localhost:7072/platforms - Request: {
+  "platform": {
+    "type": ""
+  }
+}
+ - Response Code: 400 - Response: {"targetSite":null,"message":"The platform type is required and cannot be null or empty. Please provide a valid platform type!","data":{},"innerException":null,"helpLink":null,"source":null,"hResult":-2146233088,"stackTrace":null} - TimeTaken: 188.9997 ms
+2025-09-23 20:54:41 - IP: ::1 - URL: https://localhost:7072/platforms - Request: {
+  "platform": {
+    "id": "a089ca44-63d8-4484-9666-5e03801ec5a7",
+    "type": ""
+  }
+}
+ - Response Code: 400 - Response: {"targetSite":null,"message":"The platform type is required and cannot be null or empty. Please provide a valid platform type!","data":{},"innerException":null,"helpLink":null,"source":null,"hResult":-2146233088,"stackTrace":null} - TimeTaken: 461.3678 ms
+2025-09-23 20:54:53 - IP: ::1 - URL: https://localhost:7072/platforms - Request: {
+  "platform": {
+    "id": "a089ca44-63d8-4484-9666-5e03801ec5a7",
+    "type": "PS4"
+  }
+}
+ - Response Code: 204 - Response:  - TimeTaken: 623.144 ms
+2025-09-23 20:59:43 - IP: ::1 - URL: https://localhost:7072/Genres - Request: {
+  "genre": {
+    "name": "" 
+  }
+}
+ - Response Code: 400 - Response: {"targetSite":null,"message":"The genre name is required and cannot be null or empty. Please provide a valid genre name!","data":{},"innerException":null,"helpLink":null,"source":null,"hResult":-2146233088,"stackTrace":null} - TimeTaken: 459.9363 ms
+2025-09-23 21:00:38 - IP: ::1 - URL: https://localhost:7072/Genres - Request: {
+  "genre": {
+    "name": "Heroes" 
+  }
+}
+ - Response Code: 200 - Response: {"id":"9f96c5cd-1932-4805-8f94-0400bb47eda7","name":"Heroes","parentGenreId":null,"gameGenres":[],"parentGenre":null} - TimeTaken: 777.3541 ms
+2025-09-23 21:03:11 - IP: ::1 - URL: https://localhost:7072/genres - Request: {
+  "genre": {
+    "id": "aafec555-3e71-41aa-bd03-099b68b4ab09",
+    "name": "",
+    "parentGenreId": null
+  }
+}
+ - Response Code: 400 - Response: {"targetSite":null,"message":"The genre name is required and cannot be null or empty. Please provide a valid genre name!","data":{},"innerException":null,"helpLink":null,"source":null,"hResult":-2146233088,"stackTrace":null} - TimeTaken: 204.3215 ms
+2025-09-23 21:03:21 - IP: ::1 - URL: https://localhost:7072/genres - Request: {
+  "genre": {
+    "id": "aafec555-3e71-41aa-bd03-099b68b4ab09",
+    "name": "Adventuree",
+    "parentGenreId": null
+  }
+}
+ - Response Code: 204 - Response:  - TimeTaken: 248.7443 ms
+2025-09-23 21:04:12 - IP: ::1 - URL: https://localhost:7072/Genres - Request: {
+  "genre": {
+    "name": "Horror" 
+  }
+}
+ - Response Code: 204 - Response:  - TimeTaken: 1114.014 ms
+2025-09-23 21:04:19 - IP: ::1 - URL: https://localhost:7072/Genres - Request: {
+  "genre": {
+    "name": "" 
+  }
+}
+ - Response Code: 400 - Response: The genre name is required and cannot be null or empty. Please provide a valid genre name! - TimeTaken: 14.851 ms
+2025-09-23 21:15:47 - IP: ::1 - URL: https://localhost:7072/Publishers - Request:  - Response Code: 415 - Response: {"type":"https://tools.ietf.org/html/rfc9110#section-15.5.16","title":"Unsupported Media Type","status":415,"traceId":"00-09129dcf87f150deff668e0dec3b6663-4c2a8296933604c5-00","requestedId":"0HNFQSORAQEMO:00000001"} - TimeTaken: 342.7941 ms
+2025-09-23 21:18:17 - IP: ::1 - URL: https://localhost:7072/Publishers - Request: {
+  "publisher": {
+    "id": "2e57d47c-9ef9-4bc9-be56-2db66746ae8c",
+    "companyName": "TechGame Classics",
+    "homePage": "string",
+    "description": "string"
+  }
+} - Response Code: 200 - Response: {"id":"32f99bd6-1d85-4ba1-a568-d0ab3c03b7ba","companyName":"TechGame Classics","homePage":"string","description":"string","games":[]} - TimeTaken: 433.6933 ms
+2025-09-23 21:37:21 - IP: ::1 - URL: https://localhost:7072/Publishers - Request: {
+  "publisher": {
+    "id": "2e57d47c-9ef9-4bc9-be56-2db66746ae8c",
+    "companyName": "TechGamess Classics",
+    "homePage": "string",
+    "description": "string"
+  }
+} - Response Code: 204 - Response:  - TimeTaken: 259.785 ms
+2025-09-23 22:42:25 - IP: ::1 - URL: https://localhost:7072/Publishers/2e57d47c-9ef9-4bc9-be56-2db66746ae8c - Request:  - Response Code: 405 - Response:  - TimeTaken: 2.6592 ms
+2025-09-23 22:47:39 - IP: ::1 - URL: https://localhost:7072/Publishers/2e57d47c-9ef9-4bc9-be56-2db66746ae8c - Request:  - Response Code: 204 - Response:  - TimeTaken: 246.3227 ms

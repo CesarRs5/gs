@@ -1,0 +1,1 @@
+{"Id":"62862935-c620-4f44-9df7-ea3189ba7ef8","Name":"Chai","Key":"chai","Description":null,"Price":18,"UnitInStock":39,"Discount":0,"PublisherId":"7acba461-5187-4357-9053-2aa5c752675c","CreatedAt":"2025-11-19T19:59:06.1408926-06:00","ViewsCount":1,"Publisher":null,"Comments":[]}
