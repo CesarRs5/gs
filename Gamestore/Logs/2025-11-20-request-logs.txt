@@ -81,3 +81,85 @@
 2025-11-20 02:03:16 - IP: ::1 - URL: https://localhost:7072/games/pagination-options - Request:  - Response Code: 200 - Response: ["10","20","50","100","all"] - TimeTaken: 0.185 ms
 2025-11-20 02:03:16 - IP: ::1 - URL: https://localhost:7072/games/sorting-options - Request:  - Response Code: 200 - Response: ["Most popular","Most commented","Price ASC","Price DESC","New"] - TimeTaken: 0.1477 ms
 2025-11-20 02:03:16 - IP: ::1 - URL: https://localhost:7072/games?maxPrice=&minPrice=&name=&datePublishing=&sort=&page=1&pageCount=10&trigger=ApplyFilters - Request:  - Response Code: 200 - Response: {"games":[{"id":"edf2f307-dcad-4a7c-a18b-0d99ee6e28f8","description":"Some text","key":"mile-morales2","name":"Mile Morales2","price":500,"discount":50,"unitInStock":50},{"id":"6bb179e3-764e-42c3-afc4-2df957ebe000","description":null,"key":"tofu","name":"Tofu","price":23,"discount":0,"unitInStock":35},{"id":"aae01c5c-eec8-48c9-8f1b-5a8749d2c47d","description":"Some text","key":"mile-morales","name":"Mile Morales","price":500,"discount":50,"unitInStock":50},{"id":"9fa66a6f-2f93-4109-a98a-65ea9cee3623","description":null,"key":"northwoods-cranberry-sauce","name":"Northwoods Cranberry Sauce","price":40,"discount":0,"unitInStock":6},{"id":"1345634b-3b52-4076-b7cd-6675891173d0","description":"Some text","key":"mile-morales3","name":"Mile Morales3","price":500,"discount":50,"unitInStock":50},{"id":"4f692eef-871f-4817-a780-6f7f6427786a","description":"Some text","key":"mile-morales4","name":"Mile Morales4","price":500,"discount":50,"unitInStock":50},{"id":"2bb14c65-dcd0-48d4-942b-874ba567c11b","description":"Some text","key":"mile-morales6","name":"Mile Morales6","price":500,"discount":50,"unitInStock":50},{"id":"a03e2690-e496-41b7-8cfe-a7c75b3fbd12","description":null,"key":"aniseed-syrup","name":"Aniseed Syrup","price":10,"discount":0,"unitInStock":13},{"id":"11ff7749-f057-4ccd-a50f-ad74d3a5152c","description":"Some text","key":"mile-morales5","name":"Mile Morales5","price":500,"discount":50,"unitInStock":50},{"id":"69805e7a-096f-430e-8e0e-b96acdd93fd2","description":null,"key":"uncle-bobs-organic-dried-pears","name":"Uncle Bob's Organic Dried Pears","price":30,"discount":0,"unitInStock":15}],"totalPages":9,"currentPage":1} - TimeTaken: 47.8073 ms
+2025-11-20 23:31:26 - IP: ::1 - URL: https://localhost:7072/users/ - Request: {
+  "user": {
+    "name": "testuser"
+  },
+  "roles": [
+    "529e960f-79c9-4e25-b3ef-a5ce8cbb42bc",
+    "765f9e20-fb70-4837-8b22-5d280ad9d2d2"
+  ],
+  "password": "SuperSecurePassword123"
+} - Response Code: 200 - Response: {"user":null,"roles":null,"password":null} - TimeTaken: 151.6983 ms
+2025-11-20 23:31:50 - IP: ::1 - URL: https://localhost:7072/users/ - Request:  - Response Code: 200 - Response: {"user":null,"roles":null,"password":null} - TimeTaken: 3.3937 ms
+2025-11-20 23:31:54 - IP: ::1 - URL: https://localhost:7072/users/ - Request:  - Response Code: 200 - Response: {"user":null,"roles":null,"password":null} - TimeTaken: 0.7893 ms
+2025-11-20 23:32:31 - IP: ::1 - URL: https://localhost:7072/users/ - Request: {
+  "user": {
+    "name": "testuser"
+  },
+  "roles": [
+    "529e960f-79c9-4e25-b3ef-a5ce8cbb42bc",
+    "765f9e20-fb70-4837-8b22-5d280ad9d2d2"
+  ],
+  "password": "SuperSecurePassword123"
+} - Response Code: 200 - Response: {"user":null,"roles":null,"password":null} - TimeTaken: 1.3015 ms
+2025-11-20 23:33:36 - IP: ::1 - URL: https://localhost:7072/users/ - Request: {
+  "user": {
+    "name": "testuser"
+  },
+  "roles": [
+    "529e960f-79c9-4e25-b3ef-a5ce8cbb42bc",
+    "765f9e20-fb70-4837-8b22-5d280ad9d2d2"
+  ],
+  "password": "SuperSecurePassword123"
+} - Response Code: 200 - Response: {"user":null,"roles":null,"password":null} - TimeTaken: 1.1985 ms
+2025-11-20 23:43:04 - IP: ::1 - URL: https://localhost:7072/users - Request: {
+    "user": {
+        "name" : "hola"
+    },
+    "roles" : [
+        "529e960f-79c9-4e25-b3ef-a5ce8cbb42bc",
+        "529e960f-79c9-4e25-b3ef-a5ce8cbb42bc"
+    ],
+    "password": "SuperSecurePassword123"
+} - Response Code: 204 - Response:  - TimeTaken: 139.9672 ms
+2025-11-20 23:44:22 - IP: ::1 - URL: https://localhost:7072/users - Request: {
+    "user": {
+        "name" : "hola"
+    },
+    "roles" : [
+        "529e960f-79c9-4e25-b3ef-a5ce8cbb42bc",
+        "529e960f-79c9-4e25-b3ef-a5ce8cbb42bc"
+    ],
+    "password": "SuperSecurePassword123"
+} - Response Code: 404 - Response:  - TimeTaken: 6.9562 ms
+2025-11-20 23:44:28 - IP: ::1 - URL: https://localhost:7072/users - Request: {
+    "user": {
+        "name" : "hola"
+    },
+    "roles" : [
+        "529e960f-79c9-4e25-b3ef-a5ce8cbb42bc",
+        "529e960f-79c9-4e25-b3ef-a5ce8cbb42bc"
+    ],
+    "password": "SuperSecurePassword123"
+} - Response Code: 404 - Response:  - TimeTaken: 0.3452 ms
+2025-11-20 23:45:03 - IP: ::1 - URL: https://localhost:7072/users - Request: {
+    "user": {
+        "name" : "hola"
+    },
+    "roles" : [
+        "529e960f-79c9-4e25-b3ef-a5ce8cbb42bc",
+        "529e960f-79c9-4e25-b3ef-a5ce8cbb42bc"
+    ],
+    "password": "SuperSecurePassword123"
+} - Response Code: 404 - Response:  - TimeTaken: 5.1351 ms
+2025-11-20 23:46:14 - IP: ::1 - URL: https://localhost:7072/users - Request: {
+    "user": {
+        "name" : "hola"
+    },
+    "roles" : [
+        "529e960f-79c9-4e25-b3ef-a5ce8cbb42bc",
+        "529e960f-79c9-4e25-b3ef-a5ce8cbb42bc"
+    ],
+    "password": "SuperSecurePassword123"
+} - Response Code: 200 - Response: {"user":{"name":"hola"},"roles":["529e960f-79c9-4e25-b3ef-a5ce8cbb42bc","529e960f-79c9-4e25-b3ef-a5ce8cbb42bc"],"password":"SuperSecurePassword123"} - TimeTaken: 163.7895 ms
