@@ -1,0 +1,1 @@
+{"Id":"22b23c92-fa41-4f8a-a860-2e5959e0efd8","Name":"Alice Mutton","Key":"alice-mutton","Description":null,"Price":39,"UnitInStock":0,"Discount":1,"PublisherId":"00000000-0000-0000-0000-000000000000","CreatedAt":"2025-11-16T15:51:51.5401769-06:00","ViewsCount":1,"Publisher":null,"Comments":[]}

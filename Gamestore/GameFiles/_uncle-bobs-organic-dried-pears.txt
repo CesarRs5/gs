@@ -1,0 +1,1 @@
+{"Id":"38b1f94a-4799-450b-a845-3d43107f6ff0","Name":"Uncle Bob\u0027s Organic Dried Pears","Key":"uncle-bobs-organic-dried-pears","Description":null,"Price":30,"UnitInStock":15,"Discount":0,"PublisherId":"00000000-0000-0000-0000-000000000000","CreatedAt":"2025-11-14T19:04:46.1860216-06:00","ViewsCount":2,"Publisher":null,"Comments":[]}

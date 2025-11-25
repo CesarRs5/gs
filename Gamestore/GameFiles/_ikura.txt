@@ -1,0 +1,1 @@
+{"Id":"351382f9-f491-44e9-aa7a-fcc249a26086","Name":"Ikura","Key":"ikura","Description":null,"Price":31,"UnitInStock":31,"Discount":0,"PublisherId":"00000000-0000-0000-0000-000000000000","CreatedAt":"2025-11-14T19:04:22.179978-06:00","ViewsCount":1,"Publisher":null,"Comments":[]}

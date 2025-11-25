@@ -1,0 +1,1 @@
+{"Id":"79172678-f0e2-4fb2-8e57-130eb2e9e95a","Name":"Northwoods Cranberry Sauce","Key":"northwoods-cranberry-sauce","Description":null,"Price":40,"UnitInStock":6,"Discount":0,"PublisherId":"00000000-0000-0000-0000-000000000000","CreatedAt":"2025-11-16T15:36:07.3664532-06:00","ViewsCount":7,"Publisher":null,"Comments":[]}

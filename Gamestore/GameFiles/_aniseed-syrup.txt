@@ -1,0 +1,1 @@
+{"Id":"f109c9fb-7946-419d-aea7-34aded1f84af","Name":"Aniseed Syrup","Key":"aniseed-syrup","Description":null,"Price":10,"UnitInStock":13,"Discount":0,"PublisherId":"7acba461-5187-4357-9053-2aa5c752675c","CreatedAt":"2025-11-19T20:01:18.337076-06:00","ViewsCount":1,"Publisher":null,"Comments":[]}
