@@ -22,15 +22,11 @@ public static class IdentityDataSeed
             if (!await roleManager.RoleExistsAsync(role))
             {
                 await roleManager.CreateAsync(new IdentityRole(role));
-            }
-        }
-
-        foreach (string roleName in rolesWithPermissions.Keys)
-        {
-            var role = await roleManager.FindByNameAsync(roleName);
-            foreach (var permission in rolesWithPermissions[roleName])
-            {
-                await roleManager.AddClaimAsync(role!, new Claim("permission", permission));
+                var currentRole = await roleManager.FindByNameAsync(role);
+                foreach (var permission in rolesWithPermissions[role])
+                {
+                    await roleManager.AddClaimAsync(currentRole!, new Claim("permission", permission));
+                }
             }
         }
     }

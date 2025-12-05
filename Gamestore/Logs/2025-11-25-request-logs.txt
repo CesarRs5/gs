@@ -1,0 +1,125 @@
+2025-11-25 00:48:48 - IP: ::1 - URL: https://localhost:7072/users/4625a518-8540-450e-ae9d-f079c597989b - Request:  - Response Code: 200 - Response: {"name":"alki","id":"4625a518-8540-450e-ae9d-f079c597989b"} - TimeTaken: 374.6318 ms
+2025-11-25 01:00:32 - IP: ::1 - URL: https://localhost:7072/users - Request:  - Response Code: 200 - Response: [{"name":"alki","id":"4625a518-8540-450e-ae9d-f079c597989b"},{"name":"bye","id":"481a2d1d-1e9f-4e95-831b-55954fc4941f"},{"name":"woud","id":"781d6757-dca9-4314-b6c6-9e635afda9be"},{"name":"alkeja","id":"893d7c2f-32b2-4c3a-be7e-74cd057dd236"},{"name":"alk","id":"8ebf507c-1dd1-453e-8e37-c9087e747c68"},{"name":"hola","id":"a4233942-71fc-48c7-9047-5f7716ce23e7"},{"name":"quien","id":"ae1dc2da-f704-47a2-9b76-c05da1ae8627"},{"name":"que","id":"e81d5bb4-278c-4e21-b85e-ecc33177054d"},{"name":"aleja","id":"f1170785-dd3c-47f5-8531-4cec5ccb797e"}] - TimeTaken: 134.0625 ms
+2025-11-25 01:03:35 - IP: ::1 - URL: https://localhost:7072/users - Request:  - Response Code: 200 - Response: [{"name":"alki","id":"4625a518-8540-450e-ae9d-f079c597989b"},{"name":"bye","id":"481a2d1d-1e9f-4e95-831b-55954fc4941f"},{"name":"woud","id":"781d6757-dca9-4314-b6c6-9e635afda9be"},{"name":"alkeja","id":"893d7c2f-32b2-4c3a-be7e-74cd057dd236"},{"name":"alk","id":"8ebf507c-1dd1-453e-8e37-c9087e747c68"},{"name":"hola","id":"a4233942-71fc-48c7-9047-5f7716ce23e7"},{"name":"quien","id":"ae1dc2da-f704-47a2-9b76-c05da1ae8627"},{"name":"que","id":"e81d5bb4-278c-4e21-b85e-ecc33177054d"},{"name":"aleja","id":"f1170785-dd3c-47f5-8531-4cec5ccb797e"}] - TimeTaken: 65.0641 ms
+2025-11-25 01:43:54 - IP: ::1 - URL: https://localhost:7072/users - Request:  - Response Code: 415 - Response: {"type":"https://tools.ietf.org/html/rfc9110#section-15.5.16","title":"Unsupported Media Type","status":415,"traceId":"00-3ab19a0787c5768e9a1cd127269e5b3e-75667294f400dff3-00","requestedId":"0HNHBOG9RIRTP:00000001"} - TimeTaken: 194.354 ms
+2025-11-25 01:44:25 - IP: ::1 - URL: https://localhost:7072/users - Request:  - Response Code: 415 - Response: {"type":"https://tools.ietf.org/html/rfc9110#section-15.5.16","title":"Unsupported Media Type","status":415,"traceId":"00-8012c57a4713524bb9dc1d4e07da1f25-601c70ead3518c6d-00","requestedId":"0HNHBOG9RIRTP:00000002"} - TimeTaken: 9.2498 ms
+2025-11-25 01:44:34 - IP: ::1 - URL: https://localhost:7072/users - Request:  - Response Code: 415 - Response: {"type":"https://tools.ietf.org/html/rfc9110#section-15.5.16","title":"Unsupported Media Type","status":415,"traceId":"00-f1be44fcfde80707570f560b6e3a1bad-b4a4295d5f38ea60-00","requestedId":"0HNHBOG9RIRTP:00000003"} - TimeTaken: 31.0928 ms
+2025-11-25 01:46:56 - IP: ::1 - URL: https://localhost:7072/users - Request:  - Response Code: 200 - Response: [{"name":"alki","id":"4625a518-8540-450e-ae9d-f079c597989b"},{"name":"bye","id":"481a2d1d-1e9f-4e95-831b-55954fc4941f"},{"name":"woud","id":"781d6757-dca9-4314-b6c6-9e635afda9be"},{"name":"alkeja","id":"893d7c2f-32b2-4c3a-be7e-74cd057dd236"},{"name":"alk","id":"8ebf507c-1dd1-453e-8e37-c9087e747c68"},{"name":"hola","id":"a4233942-71fc-48c7-9047-5f7716ce23e7"},{"name":"quien","id":"ae1dc2da-f704-47a2-9b76-c05da1ae8627"},{"name":"que","id":"e81d5bb4-278c-4e21-b85e-ecc33177054d"},{"name":"aleja","id":"f1170785-dd3c-47f5-8531-4cec5ccb797e"}] - TimeTaken: 89.0783 ms
+2025-11-25 01:48:19 - IP: ::1 - URL: https://localhost:7072/users - Request:  - Response Code: 200 - Response: jeje - TimeTaken: 67.0072 ms
+2025-11-25 01:48:27 - IP: ::1 - URL: https://localhost:7072/users - Request:  - Response Code: 200 - Response: jeje - TimeTaken: 7.0823 ms
+2025-11-25 01:49:02 - IP: ::1 - URL: https://localhost:7072/users - Request: {
+  "user": {
+    "id": "9109858d-139b-4a13-a212-c3f6cf4ccc78",
+    "name": "Vitalii"
+  },
+  "roles": [
+    "765f9e20-fb70-4837-8b22-5d280ad9d2d2"
+  ],
+  "password": "updatedpassword"
+}
+ - Response Code: 200 - Response: jeje - TimeTaken: 28.0688 ms
+2025-11-25 01:52:23 - IP: ::1 - URL: https://localhost:7072/users - Request: {
+  "user": {
+    "id": "9109858d-139b-4a13-a212-c3f6cf4ccc78",
+    "name": "Vitalii"
+  },
+  "roles": [
+    "765f9e20-fb70-4837-8b22-5d280ad9d2d2"
+  ],
+  "password": "updatedpassword"
+}
+ - Response Code: 400 - Response: {"type":"https://tools.ietf.org/html/rfc9110#section-15.5.1","title":"One or more validation errors occurred.","status":400,"errors":{"UpdateUserDto":["The UpdateUserDto field is required."]},"traceId":"00-926ffb29ca7da9887674239c82d54e48-f0df013275e6d239-00","requestedId":"0HNHBOL289ALS:00000001"} - TimeTaken: 252.7363 ms
+2025-11-25 01:54:08 - IP: ::1 - URL: https://localhost:7072/users - Request: {
+  "user": {
+    "id": "9109858d-139b-4a13-a212-c3f6cf4ccc78",
+    "name": "Vitalii"
+  },
+  "roles": [
+    "765f9e20-fb70-4837-8b22-5d280ad9d2d2"
+  ],
+  "password": "updatedpassword"
+}
+ - Response Code: 200 - Response: {"user":{"id":"9109858d-139b-4a13-a212-c3f6cf4ccc78","name":"Vitalii"},"roles":["765f9e20-fb70-4837-8b22-5d280ad9d2d2"],"password":"updatedpassword"} - TimeTaken: 276.9988 ms
+2025-11-25 06:35:35 - IP: ::1 - URL: https://localhost:7072/users - Request: {
+  "user": {
+    "id": "481a2d1d-1e9f-4e95-831b-55954fc4941f",
+    "name": "Vitaliicio"
+  },
+  "roles": [
+    "6e729555-e7bc-40bb-8fdd-bf574ca21f9e"
+    
+  ],
+  "password": "Updatedpassword3!"
+}
+ - Response Code: 204 - Response:  - TimeTaken: 2572.3476 ms
+2025-11-25 06:36:50 - IP: ::1 - URL: https://localhost:7072/users - Request: {
+  "user": {
+    "id": "481a2d1d-1e9f-4e95-831b-55954fc4941f",
+    "name": "Vitaliicio"
+  },
+  "roles": [
+    "cdbf5563-a748-48d7-8a7c-1e7a1e4596bb"
+    
+  ],
+  "password": "Updatedpassword3!"
+}
+ - Response Code: 204 - Response:  - TimeTaken: 2787.9742 ms
+2025-11-25 06:42:05 - IP: ::1 - URL: https://localhost:7072/users/481a2d1d-1e9f-4e95-831b-55954fc4941f/roles - Request:  - Response Code: 200 - Response: 481a2d1d-1e9f-4e95-831b-55954fc4941f - TimeTaken: 46.0698 ms
+2025-11-25 07:00:15 - IP: ::1 - URL: https://localhost:7072/users/481a2d1d-1e9f-4e95-831b-55954fc4941f/roles - Request:  - Response Code: 200 - Response: ["Guest"] - TimeTaken: 259.3009 ms
+2025-11-25 07:16:53 - IP: ::1 - URL: https://localhost:7072/users/481a2d1d-1e9f-4e95-831b-55954fc4941f/roles - Request:  - Response Code: 200 - Response: [{"name":"Guest","id":"cdbf5563-a748-48d7-8a7c-1e7a1e4596bb"}] - TimeTaken: 230.2883 ms
+2025-11-25 19:37:27 - IP: ::1 - URL: https://localhost:7072/users/481a2d1d-1e9f-4e95-831b-55954fc4941f/roles%20 - Request:  - Response Code: 404 - Response:  - TimeTaken: 3.6234 ms
+2025-11-25 19:38:02 - IP: ::1 - URL: https://localhost:7072/users/481a2d1d-1e9f-4e95-831b-55954fc4941f/roles - Request:  - Response Code: 200 - Response: [{"name":"Guest","id":"cdbf5563-a748-48d7-8a7c-1e7a1e4596bb"}] - TimeTaken: 683.8081 ms
+2025-11-25 19:54:09 - IP: ::1 - URL: https://localhost:7072/roles/permissions - Request:  - Response Code: 200 - Response: hola - TimeTaken: 12.0825 ms
+2025-11-25 20:11:10 - IP: ::1 - URL: https://localhost:7072/roles/274a3ab1-16c0-4c95-bad0-726f7876a956/permissions - Request:  - Response Code: 200 - Response: ["AddGame","DeleteGame","ViewGame","UpdateGame"] - TimeTaken: 223.9757 ms
+2025-11-25 20:33:44 - IP: ::1 - URL: https://localhost:7072/roles/permissions - Request:  - Response Code: 200 - Response: ["AddGame","DeleteGame","ViewGame","UpdateGame"] - TimeTaken: 184.2439 ms
+2025-11-25 20:33:49 - IP: ::1 - URL: https://localhost:7072/roles/permissions - Request:  - Response Code: 200 - Response: ["AddGame","DeleteGame","ViewGame","UpdateGame"] - TimeTaken: 235.549 ms
+2025-11-25 20:33:51 - IP: ::1 - URL: https://localhost:7072/roles/permissions - Request:  - Response Code: 200 - Response: ["AddGame","DeleteGame","ViewGame","UpdateGame"] - TimeTaken: 112.5611 ms
+2025-11-25 20:34:00 - IP: ::1 - URL: https://localhost:7072/roles/274a3ab1-16c0-4c95-bad0-726f7876a956/permissions - Request:  - Response Code: 200 - Response: ["AddGame","DeleteGame","ViewGame","UpdateGame"] - TimeTaken: 132.2303 ms
+2025-11-25 20:34:16 - IP: ::1 - URL: https://localhost:7072/roles/permissions - Request:  - Response Code: 200 - Response: ["AddGame","DeleteGame","ViewGame","UpdateGame"] - TimeTaken: 97.372 ms
+2025-11-25 21:15:10 - IP: ::1 - URL: https://localhost:7072/roles - Request: {
+  "role": {
+    "name": "capoUser"
+  },
+  "permissions": [
+    "AddGame",
+    "ViewGame",
+    "UpdateGame",
+    "UpdateOrders"
+  ]
+}
+ - Response Code: 200 - Response: {"role":{"name":"capoUser"},"permissions":["AddGame","ViewGame","UpdateGame","UpdateOrders"]} - TimeTaken: 782.2657 ms
+2025-11-25 21:17:19 - IP: ::1 - URL: https://localhost:7072/roles - Request: {
+  "role": {
+    "name": "capitoUser"
+  },
+  "permissions": [
+    "ViewGame",
+    "UpdateGame",
+    "UpdateOrders"
+  ]
+}
+ - Response Code: 200 - Response: {"role":{"name":"capitoUser"},"permissions":["ViewGame","UpdateGame","UpdateOrders"]} - TimeTaken: 472.5973 ms
+2025-11-25 21:40:44 - IP: ::1 - URL: https://localhost:7072/roles - Request:  - Response Code: 200 - Response: byebye - TimeTaken: 30.4264 ms
+2025-11-25 21:41:24 - IP: ::1 - URL: https://localhost:7072/roles - Request: {"query":"\n    query IntrospectionQuery {\n      __schema {\n        \n        queryType { name }\n        mutationType { name }\n        subscriptionType { name }\n        types {\n          ...FullType\n        }\n        directives {\n          name\n          description\n          \n          locations\n          args {\n            ...InputValue\n          }\n        }\n      }\n    }\n\n    fragment FullType on __Type {\n      kind\n      name\n      description\n      \n      fields(includeDeprecated: true) {\n        name\n        description\n        args {\n          ...InputValue\n        }\n        type {\n          ...TypeRef\n        }\n        isDeprecated\n        deprecationReason\n      }\n      inputFields {\n        ...InputValue\n      }\n      interfaces {\n        ...TypeRef\n      }\n      enumValues(includeDeprecated: true) {\n        name\n        description\n        isDeprecated\n        deprecationReason\n      }\n      possibleTypes {\n        ...TypeRef\n      }\n    }\n\n    fragment InputValue on __InputValue {\n      name\n      description\n      type { ...TypeRef }\n      defaultValue\n      \n      \n    }\n\n    fragment TypeRef on __Type {\n      kind\n      name\n      ofType {\n        kind\n        name\n        ofType {\n          kind\n          name\n          ofType {\n            kind\n            name\n            ofType {\n              kind\n              name\n              ofType {\n                kind\n                name\n                ofType {\n                  kind\n                  name\n                  ofType {\n                    kind\n                    name\n                  }\n                }\n              }\n            }\n          }\n        }\n      }\n    }\n  "} - Response Code: 400 - Response: {"type":"https://tools.ietf.org/html/rfc9110#section-15.5.1","title":"One or more validation errors occurred.","status":400,"errors":{"Role":["The Role field is required."],"Permissions":["The Permissions field is required."]},"traceId":"00-48987c0f1b871dcfb4cf5154cc501086-0702206fb3c3c5b0-00","requestedId":"0HNHCDCOUQJRO:00000002"} - TimeTaken: 89.7036 ms
+2025-11-25 21:41:25 - IP: ::1 - URL: https://localhost:7072/roles - Request: {"query":"\n    query IntrospectionQuery {\n      __schema {\n        \n        queryType { name }\n        mutationType { name }\n        subscriptionType { name }\n        types {\n          ...FullType\n        }\n        directives {\n          name\n          description\n          \n          locations\n          args {\n            ...InputValue\n          }\n        }\n      }\n    }\n\n    fragment FullType on __Type {\n      kind\n      name\n      description\n      \n      fields(includeDeprecated: true) {\n        name\n        description\n        args {\n          ...InputValue\n        }\n        type {\n          ...TypeRef\n        }\n        isDeprecated\n        deprecationReason\n      }\n      inputFields {\n        ...InputValue\n      }\n      interfaces {\n        ...TypeRef\n      }\n      enumValues(includeDeprecated: true) {\n        name\n        description\n        isDeprecated\n        deprecationReason\n      }\n      possibleTypes {\n        ...TypeRef\n      }\n    }\n\n    fragment InputValue on __InputValue {\n      name\n      description\n      type { ...TypeRef }\n      defaultValue\n      \n      \n    }\n\n    fragment TypeRef on __Type {\n      kind\n      name\n      ofType {\n        kind\n        name\n        ofType {\n          kind\n          name\n          ofType {\n            kind\n            name\n            ofType {\n              kind\n              name\n              ofType {\n                kind\n                name\n                ofType {\n                  kind\n                  name\n                  ofType {\n                    kind\n                    name\n                  }\n                }\n              }\n            }\n          }\n        }\n      }\n    }\n  "} - Response Code: 400 - Response: {"type":"https://tools.ietf.org/html/rfc9110#section-15.5.1","title":"One or more validation errors occurred.","status":400,"errors":{"Role":["The Role field is required."],"Permissions":["The Permissions field is required."]},"traceId":"00-6879c390df187007852b8b540428890e-54183428f239394a-00","requestedId":"0HNHCDCOUQJRO:00000003"} - TimeTaken: 12.9878 ms
+2025-11-25 21:46:47 - IP: ::1 - URL: https://localhost:7072/roles - Request: {
+  "role": {
+    "id" : "66b6a2a1-a8df-4585-87bb-5d8ab3648e2c",
+    "name": "capitoUser"
+  },
+  "permissions": [
+    "ViewGame",
+    "UpdateGame",
+    "UpdateOrders"
+  ]
+} - Response Code: 200 - Response: {"role":{"id":"66b6a2a1-a8df-4585-87bb-5d8ab3648e2c","name":"capitoUser"},"permissions":["ViewGame","UpdateGame","UpdateOrders"]} - TimeTaken: 119.1566 ms
+2025-11-25 22:13:42 - IP: ::1 - URL: https://localhost:7072/roles - Request: {
+  "role": {
+    "id" : "66b6a2a1-a8df-4585-87bb-5d8ab3648e2c",
+    "name": "capito"
+  },
+  "permissions": [
+    "ViewGame",
+    "AddGame"
+  ]
+} - Response Code: 204 - Response:  - TimeTaken: 440.4256 ms

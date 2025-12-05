@@ -1,0 +1,81 @@
+2025-09-19 19:12:15 - IP: ::1 - URL: https://localhost:7072/Games - Request: {
+   "game": {
+    "name": "Adventure117 game name",
+    "key": "",
+    "description": "Some text"
+  },
+  "genres": [
+    "b1a62ebc-49e2-469b-8ac8-88d048b9a628"
+  ],
+  "platforms": [
+    "b2d4f9cf-1e14-440d-991a-5c9caefcfb10",
+    "a7b26772-e4ec-4f4b-a961-7b7c76cb1f88" 
+  ],
+   "publisher": "3fa85f64-5717-4562-b3fc-2c963f66afa6"
+} - Response Code: 400 - Response: {"type":"https://tools.ietf.org/html/rfc9110#section-15.5.1","title":"One or more validation errors occurred.","status":400,"errors":{"game":["The game field is required."],"$.game":["JSON deserialization for type 'Gamestore.Dtos.GameDto' was missing required properties including: 'price', 'unitInStock', 'discount'."]},"traceId":"00-909e619e668f18fe368390deefd61768-1950422b89c4c25c-00","requestedId":"0HNFNM1EA4O1T:00000001"} - TimeTaken: 431.3922 ms
+2025-09-19 19:21:25 - IP: ::1 - URL: https://localhost:7072/Games - Request: {
+   "game": {
+    "name": "Adventure117 game name",
+    "key": "",
+    "description": "Some text",
+    "price": 0,
+    "unitInStock": 0,
+    "discount": 0
+  },
+  "genres": [
+    "310c57cc-435d-4c31-9aa4-1d837e6b070b"
+  ],
+  "platforms": [
+    "b2d4f9cf-1e14-440d-991a-5c9caefcfb10",
+    "f310c3ac-534d-4c31-8aa4-2f837f0f870b" 
+  ],
+   "publisher": "7281c672-1735-4ae6-8cc1-c1b7d8e62273"
+} - Response Code: 200 - Response: {"id":"f2459ac2-6cfa-4d88-baaf-ac73fafdde03","name":"Adventure117 game name","key":"adventure117-game-name","description":"Some text","price":0,"unitInStock":0,"discount":0,"publisherId":"7281c672-1735-4ae6-8cc1-c1b7d8e62273","publisher":null} - TimeTaken: 206.0414 ms
+2025-09-19 19:31:50 - IP: ::1 - URL: https://localhost:7072/Games - Request: {
+   "game": {
+    "name": "Adventure1 game name",
+    "key": "",
+    "description": "Some text",
+    "price": 0,
+    "unitInStock": 0,
+    "discount": 0
+  },
+  "genres": [
+    "310c57cc-435d-4c31-9aa4-1d837e6b070b"
+  ],
+  "platforms": [
+    "b2d4f9cf-1e14-440d-991a-5c9caefcfb10",
+    "f310c3ac-534d-4c31-8aa4-2f837f0f870b" 
+  ],
+   "publisher": "7281c672-1735-4ae6-8cc1-c1b7d8e62273"
+} - Response Code: 200 - Response: {"id":"d46367a4-2fd4-4227-b5ce-be02497ccd7d","name":"Adventure1 game name","key":"adventure1-game-name","description":"Some text","price":0,"unitInStock":0,"discount":0,"publisherId":"7281c672-1735-4ae6-8cc1-c1b7d8e62273","publisher":null} - TimeTaken: 71803.5827 ms
+2025-09-19 19:53:04 - IP: ::1 - URL: https://localhost:7072/Games/adventure1-game-name - Request:  - Response Code: 200 - Response: {"id":"d46367a4-2fd4-4227-b5ce-be02497ccd7d","description":"Some text","key":"adventure1-game-name","name":"Adventure1 game name","price":0,"discount":0,"unitInStock":0} - TimeTaken: 765.5202 ms
+2025-09-19 19:53:23 - IP: ::1 - URL: https://localhost:7072/Games - Request:  - Response Code: 200 - Response: [{"id":"f2459ac2-6cfa-4d88-baaf-ac73fafdde03","description":"Some text","key":"adventure117-game-name","name":"Adventure117 game name","price":0,"discount":0,"unitInStock":0},{"id":"d46367a4-2fd4-4227-b5ce-be02497ccd7d","description":"Some text","key":"adventure1-game-name","name":"Adventure1 game name","price":0,"discount":0,"unitInStock":0}] - TimeTaken: 338.5452 ms
+2025-09-19 21:05:42 - IP: ::1 - URL: https://localhost:7072/Publishers - Request: {
+  "publisher": {
+    "companyName": "string",
+    "homePage": "string",
+    "description": "string"
+  }
+} - Response Code: 200 - Response: {"publisher":{"companyName":"string","homePage":"string","description":"string"}} - TimeTaken: 84.0615 ms
+2025-09-19 21:06:34 - IP: ::1 - URL: https://localhost:7072/Publishers - Request: {
+  "publisher": {
+    "companyName": "string",
+    "homePage": "string",
+    "description": "string"
+  }
+} - Response Code: 405 - Response:  - TimeTaken: 0.9365 ms
+2025-09-19 21:06:51 - IP: ::1 - URL: https://localhost:7072/Publishers - Request: {
+  "publisher": {
+    "companyName": "string",
+    "homePage": "string",
+    "description": "string"
+  }
+} - Response Code: 200 - Response: {"publisher":{"companyName":"string","homePage":"string","description":"string"}} - TimeTaken: 2.0447 ms
+2025-09-19 21:35:42 - IP: ::1 - URL: https://localhost:7072/Publishers - Request: {
+  "publisher": {
+    "companyName": "string",
+    "homePage": "string",
+    "description": "string"
+  }
+} - Response Code: 200 - Response: {"id":"2651d872-f130-4289-931d-002ed0cf963e","companyName":"string","homePage":"string","description":"string","games":[]} - TimeTaken: 58.9383 ms

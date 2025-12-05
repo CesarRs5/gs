@@ -1,0 +1,13 @@
+2025-11-24 23:12:28 - IP: ::1 - URL: https://localhost:7072/users - Request: {
+    "user": {
+        "name" : "alkim"
+    },
+    "roles" : [
+        "274a3ab1-16c0-4c95-bad0-726f7876a956",
+        "5b63bf66-921b-4779-a6ba-3ec437f2b3eb"
+    ],
+    "password": "TestPassword123!"
+} - Response Code: 200 - Response: alkim - TimeTaken: 39469.653 ms
+2025-11-24 23:28:08 - IP: ::1 - URL: https://localhost:7072/users/jkkjjk - Request:  - Response Code: 200 - Response: jkkjjk - TimeTaken: 57.6749 ms
+2025-11-24 23:37:17 - IP: ::1 - URL: https://localhost:7072/users/8b07ea40-ebed-4e05-8877-86fd0fcf8b28 - Request:  - Response Code: 204 - Response:  - TimeTaken: 370.6873 ms
+2025-11-24 23:56:00 - IP: ::1 - URL: https://localhost:7072/users/4625a518-8540-450e-ae9d-f079c597989b - Request:  - Response Code: 200 - Response: {"id":"4625a518-8540-450e-ae9d-f079c597989b","userName":"alki","normalizedUserName":"ALKI","email":null,"normalizedEmail":null,"emailConfirmed":false,"passwordHash":"AQAAAAIAAYagAAAAEBmQHnoPMgZHFAexMvfCspUqUamHtEpoOnf3A10uUeoomLNxgFeuzbyWEVZt3VF+5w==","securityStamp":"AYE6TMWGUI4OECZZBHEGD5Z5N56TK7RW","concurrencyStamp":"cf1dfcdd-4fdb-4520-8fa6-97a6686d7422","phoneNumber":null,"phoneNumberConfirmed":false,"twoFactorEnabled":false,"lockoutEnd":null,"lockoutEnabled":true,"accessFailedCount":0} - TimeTaken: 161.1243 ms

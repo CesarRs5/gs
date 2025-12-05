@@ -183,4 +183,11 @@ public class GamesController(
         await gameService.AddViewsCountAndKeyToMongoProducts();
         return Ok("db updated");
     }
+
+    [HttpGet("all")]
+    public async Task<List<GameResponseDto>> GetAllGamesAsync()
+    {
+        var games = await gameService.GetAllGames();
+        return games;
+    }
 }

@@ -231,6 +231,26 @@ public class GameService(
         return publisher;
     }
 
+    public async Task<List<GameResponseDto>> GetAllGames()
+    {
+        var games = await unitOfWork.GamesRepo.GetAllGamesAsync();
+        var mongoGames = await mongoUnitOfWork.MongoProductsRepo.GetallProductsAsync();
+        var mappedMongoGames = EntitiesMapper.MapMongoProducts(mongoGames);
+        games.AddRange(mappedMongoGames);
+
+        var gameResponse = games.Select(g => new GameResponseDto
+        {
+            Name = g.Name,
+            Id = g.Id,
+            Description = g.Description,
+            Key = g.Key,
+            Price = g.Price,
+            Discount = g.Discount,
+            UnitInStock = g.UnitInStock,
+        }).ToList();
+        return gameResponse;
+    }
+
     private static List<Game> SelectSortingOption(List<Game> games, FilteringParamsDto request)
     {
         if (request.Sort != null)

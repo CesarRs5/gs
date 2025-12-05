@@ -22,4 +22,6 @@ public interface IGamesRepository
     Task<List<GameResponseDto>> GetGamesByPublisherId(Guid id);
 
     IQueryable<Game> GetGameFilterQueryable(FilteringParamsDto request);
+
+    Task<List<Game>> GetAllGamesAsync();
 }

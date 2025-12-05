@@ -119,4 +119,10 @@ public class GamesRepository(DataContext context, IMapper mapper) : IGamesReposi
 
         return game;
     }
+
+    public async Task<List<Game>> GetAllGamesAsync()
+    {
+        var games = await context.Games.ToListAsync();
+        return games;
+    }
 }

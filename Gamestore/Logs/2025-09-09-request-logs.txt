@@ -1,0 +1,1 @@
+2025-09-09 01:08:59 - IP: ::1 - URL: https://localhost:7072/Games/adventure7-game-name/file - Request:  - Response Code: 200 - Response: File downloading is started - TimeTaken: 513.0205 ms

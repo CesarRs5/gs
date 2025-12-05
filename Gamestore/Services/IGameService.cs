@@ -26,4 +26,6 @@ public interface IGameService
     Task<AllFieldsPublisherDto> GetPublisherByGameKey(string key);
 
     Task AddViewsCountAndKeyToMongoProducts();
+
+    Task<List<GameResponseDto>> GetAllGames();
 }
